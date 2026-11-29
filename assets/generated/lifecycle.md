@@ -1,29 +1,29 @@
 ```text
 PROJECT LIFECYCLE
 
-  PROTOTYPE (49)
+  PROTOTYPE (47)
     ├─ ark-arena-architect
     ├─ ark-mechanics-research-system
     ├─ omeil
     ├─ omeil-counterfactual-research-workbench
     ├─ resourcegather
-    └─ ... +44 more
+    └─ ... +42 more
 
-  ACTIVE (12)
+  ACTIVE (13)
+    ├─ retro-source-vault
     ├─ Nortaq-PlayNexus
     ├─ osmp
     ├─ threshold
     ├─ derceto-1992
-    ├─ ark-omnisuite
-    └─ ... +7 more
+    └─ ... +8 more
 
-  MAINTENANCE (39)
+  MAINTENANCE (41)
+    ├─ dark-web-monitoring
+    ├─ reports
     ├─ alien-image-investigation
     ├─ orion-sentinel-ai
     ├─ aurora-audio-engine
-    ├─ 911-investigation
-    ├─ better_bing_image_downloader
-    └─ ... +34 more
+    └─ ... +36 more
 
   ARCHIVED (1)
     ├─ ark-ini-manager

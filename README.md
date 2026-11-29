@@ -242,7 +242,7 @@ Full list of published Zenodo records (auto-synced from my account):
 | 23132746 | ScientificDiscoveryLab investigation: Vortex density in random wave fields | [10.5281/zenodo.23132746](https://doi.org/10.5281/zenodo.23132746) |
 | 23132744 | ScientificDiscoveryLab investigation: Speckle contrast law | [10.5281/zenodo.23132744](https://doi.org/10.5281/zenodo.23132744) |
 
-<sup>ZENODO ARCHIVE · 29 RECORDS · SYNCED 2026-11-28 UTC · rebuilt by scripts/zenodo_sync.py · owner 1912072</sup>
+<sup>ZENODO ARCHIVE · 29 RECORDS · SYNCED 2026-11-29 UTC · rebuilt by scripts/zenodo_sync.py · owner 1912072</sup>
 
 Zenodo profile: https://zenodo.org/search?q=owners:1912072
 
@@ -374,28 +374,28 @@ The real-time 53-week signal strip, system metrics, the verifiable **SIGNAL HASH
 
 ```text
 ┌─ TRANSMISSION STATUS ─────────────────────────────┐
-│ GITHUB ........... ONLINE      REPOS .............  101 │
+│ GITHUB ........... ONLINE      REPOS .............  102 │
 │ CONTRIBUTIONS ..... 1265    FOLLOWERS ..........    2 │
-│ UPLINK AGE ........  120 DAYS │
-│ SIGNAL HASH ....... 6F2D1F   SIGNAL ......... ###########=....  87%  PHASE 07 │
+│ UPLINK AGE ........  121 DAYS │
+│ SIGNAL HASH ....... 6414CF   SIGNAL ......... #########=......  67%  PHASE 07 │
 └──────────────────────────────────────────────────────┘
 
 // SIGNAL ACTIVITY -- REAL-TIME WEEK STRIP (LIVE DATA)
    00                            10                            20                            30                            40                            50    52
-   ...................................==#-###--##==###-=
+   ..................................==#-###--##==###-=-
    LOW ───────────────────────────────────────────── HIGH
 
 // SYSTEM METRICS -- SNAPSHOT (AUDITABLE)
 CONTRIBUTIONS ...... 1265
-REPOSITORIES ....... 101
+REPOSITORIES ....... 102
 FOLLOWERS .......... 2
-COLLECTED STARS .... 51
-BROADCASTING FOR ... 120 DAYS (SINCE 2026-07-31 UTC)
+COLLECTED STARS .... 50
+BROADCASTING FOR ... 121 DAYS (SINCE 2026-07-31 UTC)
 
 // RECENT CATCHES -- LAST 3 PUSHES
-  Nortaq-PlayNexus             PUSHED 2026-11-28
+  retro-source-vault           PUSHED 2026-11-29
+  Nortaq-PlayNexus             PUSHED 2026-11-29
   osmp                         PUSHED 2026-11-25
-  threshold                    PUSHED 2026-11-23
 
 // BROADCAST SCHEDULE -- REAL WORKFLOW CRONS
   SNAKE TRANSMITTER [daily] -> .github/workflows/snake.yml
@@ -413,9 +413,10 @@ COFFEE ........ REQUIRED
 ```
 
 <details>
-  <summary><code>CASES:// RAW ARCHIVE INDEX -- 101 FILES</code></summary>
+  <summary><code>CASES:// RAW ARCHIVE INDEX -- 102 FILES</code></summary>
 
 ```text
+  retro-source-vault               HTML         *0
   Nortaq-PlayNexus                 TypeScript   *1
   osmp                             TypeScript   *1
   threshold                        JavaScript   *1
@@ -515,11 +516,10 @@ COFFEE ........ REQUIRED
   terrorfibercraftark              HTML         *0
   Starminder                       Python       *0
   cookiecutter-wagtail-vix         -            *0
-  python-hid-parser                -            *1
 ```
 </details>
 
-<sup>LAST REBROADCAST 20261128 UTC . data source: GRAPHQL . hash salt public in docs/how-to-verify.md</sup>
+<sup>LAST REBROADCAST 20261129 UTC . data source: GRAPHQL . hash salt public in docs/how-to-verify.md</sup>
 
 <!-- REBROADCAST:END -->
 
@@ -557,7 +557,7 @@ PHANTOMTAPE TECHNOLOGY GENOME
 Python         ████████████████████  50
 TypeScript     ████░░░░░░░░░░░░░░░░  11
 JavaScript     ███░░░░░░░░░░░░░░░░░  8
-HTML           ██░░░░░░░░░░░░░░░░░░  6
+HTML           ██░░░░░░░░░░░░░░░░░░  7
 C#             █░░░░░░░░░░░░░░░░░░░  4
 Go             █░░░░░░░░░░░░░░░░░░░  3
 Rust           █░░░░░░░░░░░░░░░░░░░  3
@@ -570,7 +570,7 @@ AUDIO          ██████░░░░░░░░░░░░░░  12
 LANG           █████░░░░░░░░░░░░░░░  11
 GAMING         █████░░░░░░░░░░░░░░░  11
 DATA           █████░░░░░░░░░░░░░░░  10
-SYSTEMS        ███░░░░░░░░░░░░░░░░░  7
+SYSTEMS        ████░░░░░░░░░░░░░░░░  8
 EARTH          ██░░░░░░░░░░░░░░░░░░  5
 OTHER          ██░░░░░░░░░░░░░░░░░░  5
 WEB            █░░░░░░░░░░░░░░░░░░░  2
@@ -601,7 +601,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AUTOMATION · ENTERPRISE · MODERNIZATION · OPEN-SOURCE│
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 10  │
-│ STATUS █████████░  91%     │
+│ STATUS ████████░░  88%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/osmp]                        │
@@ -617,7 +617,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AMBIENTCG · BROWSER-GAME · FIRST-PERSON · GAME-PROTOTYPE│
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 6   │
-│ STATUS ████████░░  85%     │
+│ STATUS ████████░░  82%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/threshold]                        │
@@ -633,7 +633,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ ARK · ARK-SURVIVAL-EVOLVED · CALCULATOR · DISCORD-BOT│
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 4   │
-│ STATUS ████████░░  85%     │
+│ STATUS ████████░░  82%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/ark-omnisuite]                        │
@@ -649,7 +649,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AI-ASSISTANT · CODE-REVIEW · CODING-ASSISTANT · DESKTOP-APP│
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 3   │
-│ STATUS ████████░░  85%     │
+│ STATUS ████████░░  82%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/RelayStudio]                        │
@@ -665,7 +665,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AI-AGENTS · AUTOMATION · CDP · CHATGPT  │
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 2   │
-│ STATUS ████████░░  85%     │
+│ STATUS ████████░░  82%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/LoopBridge]                        │
@@ -674,33 +674,33 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 
 ```text
 PHANTOMTAPE // NIGHTLY INTELLIGENCE REPORT
-20261128
+20261129
 
-NEW REPOSITORIES ........ 101
+NEW REPOSITORIES ........ 102
 CONTRIBUTIONS (YR) ...... 1265
-REPOSITORIES ............ 101
+REPOSITORIES ............ 102
 LANGUAGES ............... 10
 TOTAL STARS ............. 51
 
 MOST ACTIVE (7 DAYS):
-  01 Nortaq-PlayNexus               0d ago
-  02 osmp                           3d ago
-  03 threshold                      5d ago
-  04 derceto-1992                   5d ago
-  05 ark-omnisuite                  5d ago
+  01 retro-source-vault             0d ago
+  02 Nortaq-PlayNexus               0d ago
+  03 osmp                           4d ago
+  04 threshold                      6d ago
+  05 derceto-1992                   6d ago
 
 SIGNAL WEATHER:
   ACTIVITY       ██████████░░  84%
   CHAOS INDEX    ████████████  100%
 
 ANOMALIES:
-  [!] pineal-godseye -- no activity for 31 days
-  [!] sapphire-continuity-research -- no activity for 31 days
-  [!] amis -- no activity for 31 days
+  [!] cosmic-discovery-engine -- no activity for 31 days
+  [!] pineal-godseye -- no activity for 32 days
+  [!] sapphire-continuity-research -- no activity for 32 days
 
 FORECAST:
   HIGH development activity
-  12 repositories active in last 14 days
+  13 repositories active in last 14 days
 
 ```
 
@@ -716,7 +716,7 @@ FORECAST:
 ║ BUILD ...............● PASS    ║
 ║ DOCUMENTATION .......● PASS    ║
 ║                                ║
-║ LAST AUDIT          20261128  ║
+║ LAST AUDIT          20261129  ║
 ╚════════════════════════════════╝
 ```
 
@@ -724,10 +724,10 @@ FORECAST:
 │ CURRENT OBSESSION              │
 ├────────────────────────────────┤
 │
+│  HTML                          │
 │  JavaScript                    │
 │  Python                        │
 │  TypeScript                    │
-│  HTML                          │
 │  Go                            │
 │  #desktop-app                  │
 │  #javascript                   │
@@ -748,8 +748,8 @@ WHILE YOU WERE AWAY...
 
   +2 repositories modified
   +1265 contributions (rolling year)
-  +101 new experiments this year
-  +101 total transmissions
+  +102 new experiments this year
+  +102 total transmissions
 
   The machine did not sleep.
 ```
@@ -757,29 +757,29 @@ WHILE YOU WERE AWAY...
 ```text
 PROJECT LIFECYCLE
 
-  PROTOTYPE (49)
+  PROTOTYPE (47)
     ├─ ark-arena-architect
     ├─ ark-mechanics-research-system
     ├─ omeil
     ├─ omeil-counterfactual-research-workbench
     ├─ resourcegather
-    └─ ... +44 more
+    └─ ... +42 more
 
-  ACTIVE (12)
+  ACTIVE (13)
+    ├─ retro-source-vault
     ├─ Nortaq-PlayNexus
     ├─ osmp
     ├─ threshold
     ├─ derceto-1992
-    ├─ ark-omnisuite
-    └─ ... +7 more
+    └─ ... +8 more
 
-  MAINTENANCE (39)
+  MAINTENANCE (41)
+    ├─ dark-web-monitoring
+    ├─ reports
     ├─ alien-image-investigation
     ├─ orion-sentinel-ai
     ├─ aurora-audio-engine
-    ├─ 911-investigation
-    ├─ better_bing_image_downloader
-    └─ ... +34 more
+    └─ ... +36 more
 
   ARCHIVED (1)
     ├─ ark-ini-manager

@@ -2,10 +2,10 @@
 │ CURRENT OBSESSION              │
 ├────────────────────────────────┤
 │
+│  HTML                          │
 │  JavaScript                    │
 │  Python                        │
 │  TypeScript                    │
-│  HTML                          │
 │  Go                            │
 │  #desktop-app                  │
 │  #javascript                   │

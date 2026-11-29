@@ -1,31 +1,31 @@
 ```text
 PHANTOMTAPE // NIGHTLY INTELLIGENCE REPORT
-20261128
+20261129
 
-NEW REPOSITORIES ........ 101
+NEW REPOSITORIES ........ 102
 CONTRIBUTIONS (YR) ...... 1265
-REPOSITORIES ............ 101
+REPOSITORIES ............ 102
 LANGUAGES ............... 10
 TOTAL STARS ............. 51
 
 MOST ACTIVE (7 DAYS):
-  01 Nortaq-PlayNexus               0d ago
-  02 osmp                           3d ago
-  03 threshold                      5d ago
-  04 derceto-1992                   5d ago
-  05 ark-omnisuite                  5d ago
+  01 retro-source-vault             0d ago
+  02 Nortaq-PlayNexus               0d ago
+  03 osmp                           4d ago
+  04 threshold                      6d ago
+  05 derceto-1992                   6d ago
 
 SIGNAL WEATHER:
   ACTIVITY       ██████████░░  84%
   CHAOS INDEX    ████████████  100%
 
 ANOMALIES:
-  [!] pineal-godseye -- no activity for 31 days
-  [!] sapphire-continuity-research -- no activity for 31 days
-  [!] amis -- no activity for 31 days
+  [!] cosmic-discovery-engine -- no activity for 31 days
+  [!] pineal-godseye -- no activity for 32 days
+  [!] sapphire-continuity-research -- no activity for 32 days
 
 FORECAST:
   HIGH development activity
-  12 repositories active in last 14 days
+  13 repositories active in last 14 days
 
 ```
