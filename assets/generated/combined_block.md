@@ -23,8 +23,8 @@ PHANTOMTAPE TECHNOLOGY GENOME
 
 Python         ████████████████████  50
 TypeScript     ████░░░░░░░░░░░░░░░░  11
+HTML           ███░░░░░░░░░░░░░░░░░  8
 JavaScript     ███░░░░░░░░░░░░░░░░░  8
-HTML           ██░░░░░░░░░░░░░░░░░░  7
 C#             █░░░░░░░░░░░░░░░░░░░  4
 Go             █░░░░░░░░░░░░░░░░░░░  3
 Rust           █░░░░░░░░░░░░░░░░░░░  3
@@ -34,9 +34,9 @@ DOMAIN GENOME
 
 AI             ████████████████████  38
 AUDIO          ██████░░░░░░░░░░░░░░  12
+DATA           █████░░░░░░░░░░░░░░░  11
 LANG           █████░░░░░░░░░░░░░░░  11
 GAMING         █████░░░░░░░░░░░░░░░  11
-DATA           █████░░░░░░░░░░░░░░░  10
 SYSTEMS        ████░░░░░░░░░░░░░░░░  8
 EARTH          ██░░░░░░░░░░░░░░░░░░  5
 OTHER          ██░░░░░░░░░░░░░░░░░░  5
@@ -68,7 +68,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AUTOMATION · ENTERPRISE · MODERNIZATION · OPEN-SOURCE│
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 10  │
-│ STATUS ████████░░  88%     │
+│ STATUS ████████░░  85%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/osmp]                        │
@@ -84,7 +84,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AMBIENTCG · BROWSER-GAME · FIRST-PERSON · GAME-PROTOTYPE│
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 6   │
-│ STATUS ████████░░  82%     │
+│ STATUS ███████░░░  79%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/threshold]                        │
@@ -100,7 +100,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ ARK · ARK-SURVIVAL-EVOLVED · CALCULATOR · DISCORD-BOT│
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 4   │
-│ STATUS ████████░░  82%     │
+│ STATUS ███████░░░  79%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/ark-omnisuite]                        │
@@ -116,7 +116,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AI-ASSISTANT · CODE-REVIEW · CODING-ASSISTANT · DESKTOP-APP│
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 3   │
-│ STATUS ████████░░  82%     │
+│ STATUS ███████░░░  79%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/RelayStudio]                        │
@@ -132,7 +132,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AI-AGENTS · AUTOMATION · CDP · CHATGPT  │
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 2   │
-│ STATUS ████████░░  82%     │
+│ STATUS ███████░░░  79%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/LoopBridge]                        │
@@ -141,33 +141,33 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 
 ```text
 PHANTOMTAPE // NIGHTLY INTELLIGENCE REPORT
-20261129
+20261130
 
-NEW REPOSITORIES ........ 102
-CONTRIBUTIONS (YR) ...... 1265
-REPOSITORIES ............ 102
+NEW REPOSITORIES ........ 103
+CONTRIBUTIONS (YR) ...... 1266
+REPOSITORIES ............ 103
 LANGUAGES ............... 10
 TOTAL STARS ............. 51
 
 MOST ACTIVE (7 DAYS):
-  01 retro-source-vault             0d ago
+  01 peffer-public-records          0d ago
   02 Nortaq-PlayNexus               0d ago
-  03 osmp                           4d ago
-  04 threshold                      6d ago
-  05 derceto-1992                   6d ago
+  03 retro-source-vault             1d ago
+  04 osmp                           5d ago
+  05 threshold                      7d ago
 
 SIGNAL WEATHER:
   ACTIVITY       ██████████░░  84%
   CHAOS INDEX    ████████████  100%
 
 ANOMALIES:
-  [!] cosmic-discovery-engine -- no activity for 31 days
-  [!] pineal-godseye -- no activity for 32 days
-  [!] sapphire-continuity-research -- no activity for 32 days
+  [!] cosmic-discovery-engine -- no activity for 32 days
+  [!] pineal-godseye -- no activity for 33 days
+  [!] sapphire-continuity-research -- no activity for 33 days
 
 FORECAST:
   HIGH development activity
-  13 repositories active in last 14 days
+  14 repositories active in last 14 days
 
 ```
 
@@ -183,7 +183,7 @@ FORECAST:
 ║ BUILD ...............● PASS    ║
 ║ DOCUMENTATION .......● PASS    ║
 ║                                ║
-║ LAST AUDIT          20261129  ║
+║ LAST AUDIT          20261130  ║
 ╚════════════════════════════════╝
 ```
 
@@ -213,10 +213,10 @@ FORECAST:
 ```text
 WHILE YOU WERE AWAY...
 
-  +2 repositories modified
-  +1265 contributions (rolling year)
-  +102 new experiments this year
-  +102 total transmissions
+  +3 repositories modified
+  +1266 contributions (rolling year)
+  +103 new experiments this year
+  +103 total transmissions
 
   The machine did not sleep.
 ```
@@ -232,13 +232,13 @@ PROJECT LIFECYCLE
     ├─ resourcegather
     └─ ... +42 more
 
-  ACTIVE (13)
-    ├─ retro-source-vault
+  ACTIVE (14)
+    ├─ peffer-public-records
     ├─ Nortaq-PlayNexus
+    ├─ retro-source-vault
     ├─ osmp
     ├─ threshold
-    ├─ derceto-1992
-    └─ ... +8 more
+    └─ ... +9 more
 
   MAINTENANCE (41)
     ├─ dark-web-monitoring
