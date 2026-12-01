@@ -242,7 +242,7 @@ Full list of published Zenodo records (auto-synced from my account):
 | 23132746 | ScientificDiscoveryLab investigation: Vortex density in random wave fields | [10.5281/zenodo.23132746](https://doi.org/10.5281/zenodo.23132746) |
 | 23132744 | ScientificDiscoveryLab investigation: Speckle contrast law | [10.5281/zenodo.23132744](https://doi.org/10.5281/zenodo.23132744) |
 
-<sup>ZENODO ARCHIVE · 29 RECORDS · SYNCED 2026-11-30 UTC · rebuilt by scripts/zenodo_sync.py · owner 1912072</sup>
+<sup>ZENODO ARCHIVE · 29 RECORDS · SYNCED 2026-12-01 UTC · rebuilt by scripts/zenodo_sync.py · owner 1912072</sup>
 
 Zenodo profile: https://zenodo.org/search?q=owners:1912072
 
@@ -376,8 +376,8 @@ The real-time 53-week signal strip, system metrics, the verifiable **SIGNAL HASH
 ┌─ TRANSMISSION STATUS ─────────────────────────────┐
 │ GITHUB ........... ONLINE      REPOS .............  103 │
 │ CONTRIBUTIONS ..... 1266    FOLLOWERS ..........    2 │
-│ UPLINK AGE ........  122 DAYS │
-│ SIGNAL HASH ....... F12AE5   SIGNAL ......... #######=........  47%  PHASE 05 │
+│ UPLINK AGE ........  123 DAYS │
+│ SIGNAL HASH ....... 6C716E   SIGNAL ......... #########=......  66%  PHASE 06 │
 └──────────────────────────────────────────────────────┘
 
 // SIGNAL ACTIVITY -- REAL-TIME WEEK STRIP (LIVE DATA)
@@ -390,11 +390,11 @@ CONTRIBUTIONS ...... 1266
 REPOSITORIES ....... 103
 FOLLOWERS .......... 2
 COLLECTED STARS .... 50
-BROADCASTING FOR ... 122 DAYS (SINCE 2026-07-31 UTC)
+BROADCASTING FOR ... 123 DAYS (SINCE 2026-07-31 UTC)
 
 // RECENT CATCHES -- LAST 3 PUSHES
+  Nortaq-PlayNexus             PUSHED 2026-12-01
   peffer-public-records        PUSHED 2026-11-30
-  Nortaq-PlayNexus             PUSHED 2026-11-30
   retro-source-vault           PUSHED 2026-11-29
 
 // BROADCAST SCHEDULE -- REAL WORKFLOW CRONS
@@ -416,8 +416,8 @@ COFFEE ........ REQUIRED
   <summary><code>CASES:// RAW ARCHIVE INDEX -- 103 FILES</code></summary>
 
 ```text
-  peffer-public-records            HTML         *0
   Nortaq-PlayNexus                 TypeScript   *1
+  peffer-public-records            HTML         *0
   retro-source-vault               HTML         *0
   osmp                             TypeScript   *1
   threshold                        JavaScript   *1
@@ -519,7 +519,7 @@ COFFEE ........ REQUIRED
 ```
 </details>
 
-<sup>LAST REBROADCAST 20261130 UTC . data source: GRAPHQL . hash salt public in docs/how-to-verify.md</sup>
+<sup>LAST REBROADCAST 20261201 UTC . data source: GRAPHQL . hash salt public in docs/how-to-verify.md</sup>
 
 <!-- REBROADCAST:END -->
 
@@ -539,13 +539,12 @@ All generated nightly from real GitHub API data by `scripts/generate_assets.py`.
 ╠══════════════════════════════════════╣
 ║                                      ║
 ║  ACTIVITY       ██████████░░   84%    ║
-║  MOMENTUM       ████████████  100%    ║
+║  MOMENTUM       █████░░░░░░░   48%    ║
 ║  BUILD PRESSURE ████████████  100%    ║
 ║  CHAOS INDEX    ████████████  100%    ║
 ║                                      ║
 ║  FORECAST                             ║
   [!] HIGH DEVELOPMENT ACTIVITY
-  [~] MULTIPLE SYSTEMS IN DEVELOPMENT
   [*] CHAOS INDEX ELEVATED
   [+] BUILD PRESSURE INCREASING
 ╚══════════════════════════════════════╝
@@ -601,7 +600,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AUTOMATION · ENTERPRISE · MODERNIZATION · OPEN-SOURCE│
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 10  │
-│ STATUS ████████░░  85%     │
+│ STATUS ████████░░  82%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/osmp]                        │
@@ -617,7 +616,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AMBIENTCG · BROWSER-GAME · FIRST-PERSON · GAME-PROTOTYPE│
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 6   │
-│ STATUS ███████░░░  79%     │
+│ STATUS ███████░░░  76%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/threshold]                        │
@@ -633,7 +632,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ ARK · ARK-SURVIVAL-EVOLVED · CALCULATOR · DISCORD-BOT│
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 4   │
-│ STATUS ███████░░░  79%     │
+│ STATUS ███████░░░  76%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/ark-omnisuite]                        │
@@ -649,7 +648,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AI-ASSISTANT · CODE-REVIEW · CODING-ASSISTANT · DESKTOP-APP│
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 3   │
-│ STATUS ███████░░░  79%     │
+│ STATUS ███████░░░  76%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/RelayStudio]                        │
@@ -665,7 +664,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AI-AGENTS · AUTOMATION · CDP · CHATGPT  │
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 2   │
-│ STATUS ███████░░░  79%     │
+│ STATUS ███████░░░  76%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/LoopBridge]                        │
@@ -674,7 +673,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 
 ```text
 PHANTOMTAPE // NIGHTLY INTELLIGENCE REPORT
-20261130
+20261201
 
 NEW REPOSITORIES ........ 103
 CONTRIBUTIONS (YR) ...... 1266
@@ -683,20 +682,19 @@ LANGUAGES ............... 10
 TOTAL STARS ............. 51
 
 MOST ACTIVE (7 DAYS):
-  01 peffer-public-records          0d ago
-  02 Nortaq-PlayNexus               0d ago
-  03 retro-source-vault             1d ago
-  04 osmp                           5d ago
-  05 threshold                      7d ago
+  01 Nortaq-PlayNexus               0d ago
+  02 peffer-public-records          1d ago
+  03 retro-source-vault             2d ago
+  04 osmp                           6d ago
 
 SIGNAL WEATHER:
   ACTIVITY       ██████████░░  84%
   CHAOS INDEX    ████████████  100%
 
 ANOMALIES:
-  [!] cosmic-discovery-engine -- no activity for 32 days
-  [!] pineal-godseye -- no activity for 33 days
-  [!] sapphire-continuity-research -- no activity for 33 days
+  [!] consciousness-indicator-battery -- no activity for 31 days
+  [!] episodic-memory -- no activity for 31 days
+  [!] ce-1-continuous-existence -- no activity for 31 days
 
 FORECAST:
   HIGH development activity
@@ -716,7 +714,7 @@ FORECAST:
 ║ BUILD ...............● PASS    ║
 ║ DOCUMENTATION .......● PASS    ║
 ║                                ║
-║ LAST AUDIT          20261130  ║
+║ LAST AUDIT          20261201  ║
 ╚════════════════════════════════╝
 ```
 
@@ -766,8 +764,8 @@ PROJECT LIFECYCLE
     └─ ... +42 more
 
   ACTIVE (14)
-    ├─ peffer-public-records
     ├─ Nortaq-PlayNexus
+    ├─ peffer-public-records
     ├─ retro-source-vault
     ├─ osmp
     ├─ threshold
