@@ -11,9 +11,9 @@ PROJECT LIFECYCLE
 
   ACTIVE (14)
     ├─ Nortaq-PlayNexus
+    ├─ osmp
     ├─ peffer-public-records
     ├─ retro-source-vault
-    ├─ osmp
     ├─ threshold
     └─ ... +9 more
 

@@ -1,6 +1,6 @@
 ```text
 PHANTOMTAPE // NIGHTLY INTELLIGENCE REPORT
-20261201
+20261203
 
 NEW REPOSITORIES ........ 103
 CONTRIBUTIONS (YR) ...... 1266
@@ -10,18 +10,18 @@ TOTAL STARS ............. 51
 
 MOST ACTIVE (7 DAYS):
   01 Nortaq-PlayNexus               0d ago
-  02 peffer-public-records          1d ago
-  03 retro-source-vault             2d ago
-  04 osmp                           6d ago
+  02 osmp                           0d ago
+  03 peffer-public-records          2d ago
+  04 retro-source-vault             3d ago
 
 SIGNAL WEATHER:
   ACTIVITY       ██████████░░  84%
   CHAOS INDEX    ████████████  100%
 
 ANOMALIES:
-  [!] consciousness-indicator-battery -- no activity for 31 days
-  [!] episodic-memory -- no activity for 31 days
-  [!] ce-1-continuous-existence -- no activity for 31 days
+  [!] aieval-lab -- no activity for 31 days
+  [!] consciousness-indicator-battery -- no activity for 32 days
+  [!] episodic-memory -- no activity for 32 days
 
 FORECAST:
   HIGH development activity
