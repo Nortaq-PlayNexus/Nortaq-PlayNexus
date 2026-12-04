@@ -11,10 +11,10 @@ PROJECT LIFECYCLE
 
   ACTIVE (14)
     ├─ Nortaq-PlayNexus
+    ├─ rust-outpost-dj-9d
     ├─ osmp
     ├─ peffer-public-records
     ├─ retro-source-vault
-    ├─ threshold
     └─ ... +9 more
 
   MAINTENANCE (41)

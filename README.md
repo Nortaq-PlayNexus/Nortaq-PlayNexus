@@ -375,27 +375,27 @@ The real-time 53-week signal strip, system metrics, the verifiable **SIGNAL HASH
 ```text
 ┌─ TRANSMISSION STATUS ─────────────────────────────┐
 │ GITHUB ........... ONLINE      REPOS .............  103 │
-│ CONTRIBUTIONS ..... 1266    FOLLOWERS ..........    2 │
-│ UPLINK AGE ........  125 DAYS │
-│ SIGNAL HASH ....... E7B47E   SIGNAL ......... #########=......  62%  PHASE 06 │
+│ CONTRIBUTIONS ..... 1340    FOLLOWERS ..........    2 │
+│ UPLINK AGE ........  126 DAYS │
+│ SIGNAL HASH ....... 9760BF   SIGNAL ......... #######=........  43%  PHASE 07 │
 └──────────────────────────────────────────────────────┘
 
 // SIGNAL ACTIVITY -- REAL-TIME WEEK STRIP (LIVE DATA)
    00                            10                            20                            30                            40                            50    52
-   ..................................==#-###--##==###-==
+   ..................................==#-###--##==###-=#
    LOW ───────────────────────────────────────────── HIGH
 
 // SYSTEM METRICS -- SNAPSHOT (AUDITABLE)
-CONTRIBUTIONS ...... 1266
+CONTRIBUTIONS ...... 1340
 REPOSITORIES ....... 103
 FOLLOWERS .......... 2
 COLLECTED STARS .... 50
-BROADCASTING FOR ... 125 DAYS (SINCE 2026-07-31 UTC)
+BROADCASTING FOR ... 126 DAYS (SINCE 2026-07-31 UTC)
 
 // RECENT CATCHES -- LAST 3 PUSHES
-  Nortaq-PlayNexus             PUSHED 2026-12-02
+  Nortaq-PlayNexus             PUSHED 2026-12-03
+  rust-outpost-dj-9d           PUSHED 2026-12-03
   osmp                         PUSHED 2026-12-02
-  peffer-public-records        PUSHED 2026-11-30
 
 // BROADCAST SCHEDULE -- REAL WORKFLOW CRONS
   SNAKE TRANSMITTER [daily] -> .github/workflows/snake.yml
@@ -417,6 +417,7 @@ COFFEE ........ REQUIRED
 
 ```text
   Nortaq-PlayNexus                 TypeScript   *1
+  rust-outpost-dj-9d               HTML         *1
   osmp                             TypeScript   *1
   peffer-public-records            HTML         *0
   retro-source-vault               HTML         *0
@@ -428,7 +429,6 @@ COFFEE ........ REQUIRED
   Royal-Commision                  JavaScript   *1
   resourcegather-vigil             Go           *1
   NASA-Anomaly-Scanner             Python       *1
-  rust-outpost-dj-9d               HTML         *1
   jfujhgv                          -            *1
   ark-arena-architect              TypeScript   *1
   ark-mechanics-research-system    TypeScript   *1
@@ -519,7 +519,7 @@ COFFEE ........ REQUIRED
 ```
 </details>
 
-<sup>LAST REBROADCAST 20261203 UTC . data source: GRAPHQL . hash salt public in docs/how-to-verify.md</sup>
+<sup>LAST REBROADCAST 20261204 UTC . data source: GRAPHQL . hash salt public in docs/how-to-verify.md</sup>
 
 <!-- REBROADCAST:END -->
 
@@ -538,13 +538,14 @@ All generated nightly from real GitHub API data by `scripts/generate_assets.py`.
 ║       PHANTOMTAPE SIGNAL WEATHER     ║
 ╠══════════════════════════════════════╣
 ║                                      ║
-║  ACTIVITY       ██████████░░   84%    ║
-║  MOMENTUM       █████░░░░░░░   48%    ║
+║  ACTIVITY       ██████████░░   89%    ║
+║  MOMENTUM       ███████░░░░░   60%    ║
 ║  BUILD PRESSURE ████████████  100%    ║
 ║  CHAOS INDEX    ████████████  100%    ║
 ║                                      ║
 ║  FORECAST                             ║
   [!] HIGH DEVELOPMENT ACTIVITY
+  [~] MULTIPLE SYSTEMS IN DEVELOPMENT
   [*] CHAOS INDEX ELEVATED
   [+] BUILD PRESSURE INCREASING
 ╚══════════════════════════════════════╝
@@ -593,6 +594,22 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 
 ```
 ╭──────────────────────────────────────────╮
+│ ◉ RUST-OUTPOST-DJ-9D                    │
+│                                          │
+│ Rust Outpost DJ 9D Ultimate - PhantomTape Windows br│
+│                                          │
+│ AUDIO · BROADCAST · DESKTOP-APP · DJ    │
+│                                          │
+│ STARS  1     FORKS  0     ISSUES 0   │
+│ STATUS █████████░  97%     │
+│ MATURITY ███░░░░░░░            │
+│                                          │
+│ [https://github.com/Nortaq-PlayNexus/rust-outpost-dj-9d]                        │
+╰──────────────────────────────────────────╯
+```
+
+```
+╭──────────────────────────────────────────╮
 │ ◉ OSMP                                  │
 │                                          │
 │ Open Source Modernization Platform - an autonomous e│
@@ -600,7 +617,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AUTOMATION · ENTERPRISE · MODERNIZATION · OPEN-SOURCE│
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 10  │
-│ STATUS █████████░  97%     │
+│ STATUS █████████░  94%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/osmp]                        │
@@ -616,7 +633,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AMBIENTCG · BROWSER-GAME · FIRST-PERSON · GAME-PROTOTYPE│
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 6   │
-│ STATUS ███████░░░  70%     │
+│ STATUS ██████░░░░  67%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/threshold]                        │
@@ -632,7 +649,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ ARK · ARK-SURVIVAL-EVOLVED · CALCULATOR · DISCORD-BOT│
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 4   │
-│ STATUS ███████░░░  70%     │
+│ STATUS ██████░░░░  67%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/ark-omnisuite]                        │
@@ -648,53 +665,38 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AI-ASSISTANT · CODE-REVIEW · CODING-ASSISTANT · DESKTOP-APP│
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 3   │
-│ STATUS ███████░░░  70%     │
+│ STATUS ██████░░░░  67%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/RelayStudio]                        │
 ╰──────────────────────────────────────────╯
 ```
 
-```
-╭──────────────────────────────────────────╮
-│ ◉ LOOPBRIDGE                            │
-│                                          │
-│ Local-first Windows relay that bridges ChatGPT (Brav│
-│                                          │
-│ AI-AGENTS · AUTOMATION · CDP · CHATGPT  │
-│                                          │
-│ STARS  1     FORKS  0     ISSUES 2   │
-│ STATUS ███████░░░  70%     │
-│ MATURITY ███░░░░░░░            │
-│                                          │
-│ [https://github.com/Nortaq-PlayNexus/LoopBridge]                        │
-╰──────────────────────────────────────────╯
-```
-
 ```text
 PHANTOMTAPE // NIGHTLY INTELLIGENCE REPORT
-20261203
+20261204
 
 NEW REPOSITORIES ........ 103
-CONTRIBUTIONS (YR) ...... 1266
+CONTRIBUTIONS (YR) ...... 1340
 REPOSITORIES ............ 103
 LANGUAGES ............... 10
 TOTAL STARS ............. 51
 
 MOST ACTIVE (7 DAYS):
   01 Nortaq-PlayNexus               0d ago
-  02 osmp                           0d ago
-  03 peffer-public-records          2d ago
-  04 retro-source-vault             3d ago
+  02 rust-outpost-dj-9d             0d ago
+  03 osmp                           1d ago
+  04 peffer-public-records          3d ago
+  05 retro-source-vault             4d ago
 
 SIGNAL WEATHER:
-  ACTIVITY       ██████████░░  84%
+  ACTIVITY       ██████████░░  89%
   CHAOS INDEX    ████████████  100%
 
 ANOMALIES:
-  [!] aieval-lab -- no activity for 31 days
-  [!] consciousness-indicator-battery -- no activity for 32 days
-  [!] episodic-memory -- no activity for 32 days
+  [!] aieval-lab -- no activity for 32 days
+  [!] consciousness-indicator-battery -- no activity for 33 days
+  [!] episodic-memory -- no activity for 33 days
 
 FORECAST:
   HIGH development activity
@@ -714,7 +716,7 @@ FORECAST:
 ║ BUILD ...............● PASS    ║
 ║ DOCUMENTATION .......● PASS    ║
 ║                                ║
-║ LAST AUDIT          20261203  ║
+║ LAST AUDIT          20261204  ║
 ╚════════════════════════════════╝
 ```
 
@@ -745,7 +747,7 @@ FORECAST:
 WHILE YOU WERE AWAY...
 
   +4 repositories modified
-  +1266 contributions (rolling year)
+  +1340 contributions (rolling year)
   +103 new experiments this year
   +103 total transmissions
 
@@ -765,10 +767,10 @@ PROJECT LIFECYCLE
 
   ACTIVE (14)
     ├─ Nortaq-PlayNexus
+    ├─ rust-outpost-dj-9d
     ├─ osmp
     ├─ peffer-public-records
     ├─ retro-source-vault
-    ├─ threshold
     └─ ... +9 more
 
   MAINTENANCE (41)
