@@ -1,21 +1,21 @@
 ```text
 PROJECT LIFECYCLE
 
-  PROTOTYPE (47)
+  PROTOTYPE (48)
+    ├─ jfujhgv
     ├─ ark-arena-architect
     ├─ ark-mechanics-research-system
     ├─ omeil
     ├─ omeil-counterfactual-research-workbench
-    ├─ resourcegather
-    └─ ... +42 more
+    └─ ... +43 more
 
-  ACTIVE (14)
+  ACTIVE (13)
     ├─ Nortaq-PlayNexus
     ├─ rust-outpost-dj-9d
     ├─ osmp
     ├─ peffer-public-records
     ├─ retro-source-vault
-    └─ ... +9 more
+    └─ ... +8 more
 
   MAINTENANCE (41)
     ├─ dark-web-monitoring
