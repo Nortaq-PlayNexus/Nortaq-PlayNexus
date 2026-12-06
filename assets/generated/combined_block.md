@@ -5,8 +5,8 @@
 ║       PHANTOMTAPE SIGNAL WEATHER     ║
 ╠══════════════════════════════════════╣
 ║                                      ║
-║  ACTIVITY       ██████████░░   89%    ║
-║  MOMENTUM       ███████░░░░░   60%    ║
+║  ACTIVITY       ██████████░░   90%    ║
+║  MOMENTUM       ██████████░░   84%    ║
 ║  BUILD PRESSURE ████████████  100%    ║
 ║  CHAOS INDEX    ████████████  100%    ║
 ║                                      ║
@@ -21,7 +21,7 @@
 ```
 PHANTOMTAPE TECHNOLOGY GENOME
 
-Python         ████████████████████  50
+Python         ████████████████████  51
 TypeScript     ████░░░░░░░░░░░░░░░░  11
 HTML           ███░░░░░░░░░░░░░░░░░  8
 JavaScript     ███░░░░░░░░░░░░░░░░░  8
@@ -32,15 +32,31 @@ Shell          ░░░░░░░░░░░░░░░░░░░░  2
 
 DOMAIN GENOME
 
-AI             ████████████████████  38
+AI             ████████████████████  39
 AUDIO          ██████░░░░░░░░░░░░░░  12
 LANG           █████░░░░░░░░░░░░░░░  11
 DATA           █████░░░░░░░░░░░░░░░  11
 GAMING         █████░░░░░░░░░░░░░░░  11
 SYSTEMS        ████░░░░░░░░░░░░░░░░  8
-EARTH          ██░░░░░░░░░░░░░░░░░░  5
+EARTH          ███░░░░░░░░░░░░░░░░░  6
 OTHER          ██░░░░░░░░░░░░░░░░░░  5
 WEB            █░░░░░░░░░░░░░░░░░░░  2
+```
+
+```
+╭──────────────────────────────────────────╮
+│ ◉ BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-MIDNIGHT-CLIMAX-QKHILLTOP│
+│                                          │
+│ I've dedicated time to tracking down, gathering and │
+│                                          │
+│ AI                                      │
+│                                          │
+│ STARS  1     FORKS  0     ISSUES 0   │
+│ STATUS ██████████ 100%     │
+│ MATURITY ███░░░░░░░            │
+│                                          │
+│ [https://github.com/Nortaq-PlayNexus/BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP]                        │
+╰──────────────────────────────────────────╯
 ```
 
 ```
@@ -68,7 +84,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AUDIO · BROADCAST · DESKTOP-APP · DJ    │
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 0   │
-│ STATUS █████████░  94%     │
+│ STATUS █████████░  91%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/rust-outpost-dj-9d]                        │
@@ -84,10 +100,26 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AUTOMATION · ENTERPRISE · MODERNIZATION · OPEN-SOURCE│
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 10  │
-│ STATUS █████████░  91%     │
+│ STATUS ████████░░  88%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/osmp]                        │
+╰──────────────────────────────────────────╯
+```
+
+```
+╭──────────────────────────────────────────╮
+│ ◉ EPSTEIN-FILES-ARCHIVE                 │
+│                                          │
+│ Source-first archive of the Epstein record: SDNY uns│
+│                                          │
+│ EARTH                                   │
+│                                          │
+│ STARS  0     FORKS  0     ISSUES 0   │
+│ STATUS ██████████ 100%     │
+│ MATURITY ██░░░░░░░░            │
+│                                          │
+│ [https://github.com/Nortaq-PlayNexus/EPSTEIN-FILES-ARCHIVE]                        │
 ╰──────────────────────────────────────────╯
 ```
 
@@ -100,74 +132,42 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AMBIENTCG · BROWSER-GAME · FIRST-PERSON · GAME-PROTOTYPE│
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 6   │
-│ STATUS ██████░░░░  64%     │
+│ STATUS ██████░░░░  61%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/threshold]                        │
 ╰──────────────────────────────────────────╯
 ```
 
-```
-╭──────────────────────────────────────────╮
-│ ◉ ARK-OMNISUITE                         │
-│                                          │
-│ Unofficial local-first ARK: Survival Evolved plannin│
-│                                          │
-│ ARK · ARK-SURVIVAL-EVOLVED · CALCULATOR · DISCORD-BOT│
-│                                          │
-│ STARS  1     FORKS  0     ISSUES 4   │
-│ STATUS ██████░░░░  64%     │
-│ MATURITY ███░░░░░░░            │
-│                                          │
-│ [https://github.com/Nortaq-PlayNexus/ark-omnisuite]                        │
-╰──────────────────────────────────────────╯
-```
-
-```
-╭──────────────────────────────────────────╮
-│ ◉ RELAYSTUDIO                           │
-│                                          │
-│ Relay Studio Desktop — Windows 11 x64 Electron codin│
-│                                          │
-│ AI-ASSISTANT · CODE-REVIEW · CODING-ASSISTANT · DESKTOP-APP│
-│                                          │
-│ STARS  1     FORKS  0     ISSUES 3   │
-│ STATUS ██████░░░░  64%     │
-│ MATURITY ███░░░░░░░            │
-│                                          │
-│ [https://github.com/Nortaq-PlayNexus/RelayStudio]                        │
-╰──────────────────────────────────────────╯
-```
-
 ```text
 PHANTOMTAPE // NIGHTLY INTELLIGENCE REPORT
-20261205
+20261206
 
-NEW REPOSITORIES ........ 103
-CONTRIBUTIONS (YR) ...... 1345
-REPOSITORIES ............ 103
+NEW REPOSITORIES ........ 105
+CONTRIBUTIONS (YR) ...... 1360
+REPOSITORIES ............ 105
 LANGUAGES ............... 10
-TOTAL STARS ............. 51
+TOTAL STARS ............. 52
 
 MOST ACTIVE (7 DAYS):
-  01 Nortaq-PlayNexus               0d ago
-  02 rust-outpost-dj-9d             2d ago
-  03 osmp                           3d ago
-  04 peffer-public-records          5d ago
-  05 retro-source-vault             6d ago
+  01 BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP 0d ago
+  02 EPSTEIN-FILES-ARCHIVE          0d ago
+  03 Nortaq-PlayNexus               0d ago
+  04 rust-outpost-dj-9d             3d ago
+  05 osmp                           4d ago
 
 SIGNAL WEATHER:
-  ACTIVITY       ██████████░░  89%
+  ACTIVITY       ██████████░░  90%
   CHAOS INDEX    ████████████  100%
 
 ANOMALIES:
-  [!] aieval-lab -- no activity for 34 days
-  [!] consciousness-indicator-battery -- no activity for 35 days
-  [!] episodic-memory -- no activity for 35 days
+  [!] aieval-lab -- no activity for 35 days
+  [!] consciousness-indicator-battery -- no activity for 36 days
+  [!] episodic-memory -- no activity for 36 days
 
 FORECAST:
   HIGH development activity
-  13 repositories active in last 14 days
+  15 repositories active in last 14 days
 
 ```
 
@@ -183,7 +183,7 @@ FORECAST:
 ║ BUILD ...............● PASS    ║
 ║ DOCUMENTATION .......● PASS    ║
 ║                                ║
-║ LAST AUDIT          20261205  ║
+║ LAST AUDIT          20261206  ║
 ╚════════════════════════════════╝
 ```
 
@@ -191,9 +191,9 @@ FORECAST:
 │ CURRENT OBSESSION              │
 ├────────────────────────────────┤
 │
+│  Python                        │
 │  HTML                          │
 │  JavaScript                    │
-│  Python                        │
 │  TypeScript                    │
 │  Go                            │
 │  #desktop-app                  │
@@ -213,10 +213,10 @@ FORECAST:
 ```text
 WHILE YOU WERE AWAY...
 
-  +3 repositories modified
-  +1345 contributions (rolling year)
-  +103 new experiments this year
-  +103 total transmissions
+  +4 repositories modified
+  +1360 contributions (rolling year)
+  +105 new experiments this year
+  +105 total transmissions
 
   The machine did not sleep.
 ```
@@ -232,13 +232,13 @@ PROJECT LIFECYCLE
     ├─ omeil-counterfactual-research-workbench
     └─ ... +43 more
 
-  ACTIVE (13)
+  ACTIVE (15)
+    ├─ BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP
+    ├─ EPSTEIN-FILES-ARCHIVE
     ├─ Nortaq-PlayNexus
     ├─ rust-outpost-dj-9d
     ├─ osmp
-    ├─ peffer-public-records
-    ├─ retro-source-vault
-    └─ ... +8 more
+    └─ ... +10 more
 
   MAINTENANCE (41)
     ├─ dark-web-monitoring

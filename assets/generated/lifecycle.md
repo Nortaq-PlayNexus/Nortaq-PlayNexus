@@ -9,13 +9,13 @@ PROJECT LIFECYCLE
     ├─ omeil-counterfactual-research-workbench
     └─ ... +43 more
 
-  ACTIVE (13)
+  ACTIVE (15)
+    ├─ BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP
+    ├─ EPSTEIN-FILES-ARCHIVE
     ├─ Nortaq-PlayNexus
     ├─ rust-outpost-dj-9d
     ├─ osmp
-    ├─ peffer-public-records
-    ├─ retro-source-vault
-    └─ ... +8 more
+    └─ ... +10 more
 
   MAINTENANCE (41)
     ├─ dark-web-monitoring
