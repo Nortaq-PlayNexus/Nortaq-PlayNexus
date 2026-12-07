@@ -217,7 +217,7 @@
 <circle cx="40" cy="1558" r="5" fill="#00E5FF"/>
 <text x="52" y="1562" fill="#00E5FF" font-size="11" font-weight="bold"># SYSTEMS (8)</text>
 <line x1="40" y1="1564" x2="40" y2="1586" stroke="#00E5FF" stroke-width="1" opacity="0.4"/>
-<circle cx="40" cy="1586" r="3" fill="#B8FF1E"/>
+<circle cx="40" cy="1586" r="3" fill="#FFC430"/>
 <text x="52" y="1589" fill="#E8E8E8" font-size="9">retro-source-vault</text>
 <text x="660" y="1589" fill="#8A8A8A" font-size="9">HTML</text>
 <line x1="40" y1="1592" x2="40" y2="1614" stroke="#00E5FF" stroke-width="1" opacity="0.4"/>

@@ -242,7 +242,7 @@ Full list of published Zenodo records (auto-synced from my account):
 | 23132746 | ScientificDiscoveryLab investigation: Vortex density in random wave fields | [10.5281/zenodo.23132746](https://doi.org/10.5281/zenodo.23132746) |
 | 23132744 | ScientificDiscoveryLab investigation: Speckle contrast law | [10.5281/zenodo.23132744](https://doi.org/10.5281/zenodo.23132744) |
 
-<sup>ZENODO ARCHIVE · 29 RECORDS · SYNCED 2026-12-05 UTC · rebuilt by scripts/zenodo_sync.py · owner 1912072</sup>
+<sup>ZENODO ARCHIVE · 29 RECORDS · SYNCED 2026-12-07 UTC · rebuilt by scripts/zenodo_sync.py · owner 1912072</sup>
 
 Zenodo profile: https://zenodo.org/search?q=owners:1912072
 
@@ -375,27 +375,27 @@ The real-time 53-week signal strip, system metrics, the verifiable **SIGNAL HASH
 ```text
 ┌─ TRANSMISSION STATUS ─────────────────────────────┐
 │ GITHUB ........... ONLINE      REPOS .............  105 │
-│ CONTRIBUTIONS ..... 1360    FOLLOWERS ..........    2 │
-│ UPLINK AGE ........  128 DAYS │
-│ SIGNAL HASH ....... B7C050   SIGNAL ......... #########=......  60%  PHASE 00 │
+│ CONTRIBUTIONS ..... 1363    FOLLOWERS ..........    2 │
+│ UPLINK AGE ........  129 DAYS │
+│ SIGNAL HASH ....... C7715F   SIGNAL ......... ##########=.....  77%  PHASE 07 │
 └──────────────────────────────────────────────────────┘
 
 // SIGNAL ACTIVITY -- REAL-TIME WEEK STRIP (LIVE DATA)
    00                            10                            20                            30                            40                            50    52
-   .................................==#-###--##==###-=#=
+   .................................==#-###--##==###-=##
    LOW ───────────────────────────────────────────── HIGH
 
 // SYSTEM METRICS -- SNAPSHOT (AUDITABLE)
-CONTRIBUTIONS ...... 1360
+CONTRIBUTIONS ...... 1363
 REPOSITORIES ....... 105
 FOLLOWERS .......... 2
 COLLECTED STARS .... 51
-BROADCASTING FOR ... 128 DAYS (SINCE 2026-07-31 UTC)
+BROADCASTING FOR ... 129 DAYS (SINCE 2026-07-31 UTC)
 
 // RECENT CATCHES -- LAST 3 PUSHES
+  Nortaq-PlayNexus             PUSHED 2026-12-07
   BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP PUSHED 2026-12-06
   EPSTEIN-FILES-ARCHIVE        PUSHED 2026-12-06
-  Nortaq-PlayNexus             PUSHED 2026-12-06
 
 // BROADCAST SCHEDULE -- REAL WORKFLOW CRONS
   SNAKE TRANSMITTER [daily] -> .github/workflows/snake.yml
@@ -416,9 +416,9 @@ COFFEE ........ REQUIRED
   <summary><code>CASES:// RAW ARCHIVE INDEX -- 105 FILES</code></summary>
 
 ```text
+  Nortaq-PlayNexus                 TypeScript   *1
   BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP Python       *1
   EPSTEIN-FILES-ARCHIVE            -            *0
-  Nortaq-PlayNexus                 TypeScript   *1
   rust-outpost-dj-9d               HTML         *1
   osmp                             TypeScript   *1
   peffer-public-records            HTML         *0
@@ -519,7 +519,7 @@ COFFEE ........ REQUIRED
 ```
 </details>
 
-<sup>LAST REBROADCAST 20261206 UTC . data source: GRAPHQL . hash salt public in docs/how-to-verify.md</sup>
+<sup>LAST REBROADCAST 20261207 UTC . data source: GRAPHQL . hash salt public in docs/how-to-verify.md</sup>
 
 <!-- REBROADCAST:END -->
 
@@ -539,7 +539,7 @@ All generated nightly from real GitHub API data by `scripts/generate_assets.py`.
 ╠══════════════════════════════════════╣
 ║                                      ║
 ║  ACTIVITY       ██████████░░   90%    ║
-║  MOMENTUM       ██████████░░   84%    ║
+║  MOMENTUM       ████████░░░░   72%    ║
 ║  BUILD PRESSURE ████████████  100%    ║
 ║  CHAOS INDEX    ████████████  100%    ║
 ║                                      ║
@@ -578,22 +578,6 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 
 ```
 ╭──────────────────────────────────────────╮
-│ ◉ BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-MIDNIGHT-CLIMAX-QKHILLTOP│
-│                                          │
-│ I've dedicated time to tracking down, gathering and │
-│                                          │
-│ AI                                      │
-│                                          │
-│ STARS  1     FORKS  0     ISSUES 0   │
-│ STATUS ██████████ 100%     │
-│ MATURITY ███░░░░░░░            │
-│                                          │
-│ [https://github.com/Nortaq-PlayNexus/BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP]                        │
-╰──────────────────────────────────────────╯
-```
-
-```
-╭──────────────────────────────────────────╮
 │ ◉ NORTAQ-PLAYNEXUS                      │
 │                                          │
 │ DJ PHANTOMTAPE // PIRATE DIGITAL BROADCAST - profile│
@@ -610,6 +594,22 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 
 ```
 ╭──────────────────────────────────────────╮
+│ ◉ BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-MIDNIGHT-CLIMAX-QKHILLTOP│
+│                                          │
+│ I've dedicated time to tracking down, gathering and │
+│                                          │
+│ AI                                      │
+│                                          │
+│ STARS  1     FORKS  0     ISSUES 0   │
+│ STATUS █████████░  97%     │
+│ MATURITY ███░░░░░░░            │
+│                                          │
+│ [https://github.com/Nortaq-PlayNexus/BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP]                        │
+╰──────────────────────────────────────────╯
+```
+
+```
+╭──────────────────────────────────────────╮
 │ ◉ RUST-OUTPOST-DJ-9D                    │
 │                                          │
 │ Rust Outpost DJ 9D Ultimate - PhantomTape Windows br│
@@ -617,7 +617,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AUDIO · BROADCAST · DESKTOP-APP · DJ    │
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 0   │
-│ STATUS █████████░  91%     │
+│ STATUS ████████░░  88%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/rust-outpost-dj-9d]                        │
@@ -633,7 +633,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AUTOMATION · ENTERPRISE · MODERNIZATION · OPEN-SOURCE│
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 10  │
-│ STATUS ████████░░  88%     │
+│ STATUS ████████░░  85%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/osmp]                        │
@@ -649,7 +649,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ EARTH                                   │
 │                                          │
 │ STARS  0     FORKS  0     ISSUES 0   │
-│ STATUS ██████████ 100%     │
+│ STATUS █████████░  97%     │
 │ MATURITY ██░░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/EPSTEIN-FILES-ARCHIVE]                        │
@@ -665,7 +665,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AMBIENTCG · BROWSER-GAME · FIRST-PERSON · GAME-PROTOTYPE│
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 6   │
-│ STATUS ██████░░░░  61%     │
+│ STATUS █████░░░░░  58%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/threshold]                        │
@@ -674,33 +674,33 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 
 ```text
 PHANTOMTAPE // NIGHTLY INTELLIGENCE REPORT
-20261206
+20261207
 
 NEW REPOSITORIES ........ 105
-CONTRIBUTIONS (YR) ...... 1360
+CONTRIBUTIONS (YR) ...... 1363
 REPOSITORIES ............ 105
 LANGUAGES ............... 10
 TOTAL STARS ............. 52
 
 MOST ACTIVE (7 DAYS):
-  01 BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP 0d ago
-  02 EPSTEIN-FILES-ARCHIVE          0d ago
-  03 Nortaq-PlayNexus               0d ago
-  04 rust-outpost-dj-9d             3d ago
-  05 osmp                           4d ago
+  01 Nortaq-PlayNexus               0d ago
+  02 BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP 1d ago
+  03 EPSTEIN-FILES-ARCHIVE          1d ago
+  04 rust-outpost-dj-9d             4d ago
+  05 osmp                           5d ago
 
 SIGNAL WEATHER:
   ACTIVITY       ██████████░░  90%
   CHAOS INDEX    ████████████  100%
 
 ANOMALIES:
-  [!] aieval-lab -- no activity for 35 days
-  [!] consciousness-indicator-battery -- no activity for 36 days
-  [!] episodic-memory -- no activity for 36 days
+  [!] aieval-lab -- no activity for 36 days
+  [!] consciousness-indicator-battery -- no activity for 37 days
+  [!] episodic-memory -- no activity for 37 days
 
 FORECAST:
   HIGH development activity
-  15 repositories active in last 14 days
+  14 repositories active in last 14 days
 
 ```
 
@@ -716,7 +716,7 @@ FORECAST:
 ║ BUILD ...............● PASS    ║
 ║ DOCUMENTATION .......● PASS    ║
 ║                                ║
-║ LAST AUDIT          20261206  ║
+║ LAST AUDIT          20261207  ║
 ╚════════════════════════════════╝
 ```
 
@@ -724,8 +724,8 @@ FORECAST:
 │ CURRENT OBSESSION              │
 ├────────────────────────────────┤
 │
-│  Python                        │
 │  HTML                          │
+│  Python                        │
 │  JavaScript                    │
 │  TypeScript                    │
 │  Go                            │
@@ -746,8 +746,8 @@ FORECAST:
 ```text
 WHILE YOU WERE AWAY...
 
-  +4 repositories modified
-  +1360 contributions (rolling year)
+  +3 repositories modified
+  +1363 contributions (rolling year)
   +105 new experiments this year
   +105 total transmissions
 
@@ -757,21 +757,21 @@ WHILE YOU WERE AWAY...
 ```text
 PROJECT LIFECYCLE
 
-  PROTOTYPE (48)
+  PROTOTYPE (49)
+    ├─ NASA-Anomaly-Scanner
     ├─ jfujhgv
     ├─ ark-arena-architect
     ├─ ark-mechanics-research-system
     ├─ omeil
-    ├─ omeil-counterfactual-research-workbench
-    └─ ... +43 more
+    └─ ... +44 more
 
-  ACTIVE (15)
+  ACTIVE (14)
+    ├─ Nortaq-PlayNexus
     ├─ BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP
     ├─ EPSTEIN-FILES-ARCHIVE
-    ├─ Nortaq-PlayNexus
     ├─ rust-outpost-dj-9d
     ├─ osmp
-    └─ ... +10 more
+    └─ ... +9 more
 
   MAINTENANCE (41)
     ├─ dark-web-monitoring

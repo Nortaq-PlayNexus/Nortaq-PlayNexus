@@ -2,8 +2,8 @@
 │ CURRENT OBSESSION              │
 ├────────────────────────────────┤
 │
-│  Python                        │
 │  HTML                          │
+│  Python                        │
 │  JavaScript                    │
 │  TypeScript                    │
 │  Go                            │

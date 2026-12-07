@@ -1,21 +1,21 @@
 ```text
 PROJECT LIFECYCLE
 
-  PROTOTYPE (48)
+  PROTOTYPE (49)
+    ├─ NASA-Anomaly-Scanner
     ├─ jfujhgv
     ├─ ark-arena-architect
     ├─ ark-mechanics-research-system
     ├─ omeil
-    ├─ omeil-counterfactual-research-workbench
-    └─ ... +43 more
+    └─ ... +44 more
 
-  ACTIVE (15)
+  ACTIVE (14)
+    ├─ Nortaq-PlayNexus
     ├─ BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP
     ├─ EPSTEIN-FILES-ARCHIVE
-    ├─ Nortaq-PlayNexus
     ├─ rust-outpost-dj-9d
     ├─ osmp
-    └─ ... +10 more
+    └─ ... +9 more
 
   MAINTENANCE (41)
     ├─ dark-web-monitoring
