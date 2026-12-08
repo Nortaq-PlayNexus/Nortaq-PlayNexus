@@ -2,14 +2,13 @@
 """ZENODO SYNC — rebuild the README's Zenodo archive table from the live Zenodo API.
 
 The Research Bay section claims the record list is "auto-synced from my
-account"; this script makes that true. It queries the public Zenodo records
-API for everything owned by ZENODO_OWNER_ID and rewrites the block between
-the ZENODO markers in README.md.
+account"; this script queries the public Zenodo records API for everything
+owned by ZENODO_OWNER_ID and rewrites the block between the ZENODO markers.
 
-Nothing here invents data, and a broken sync never wipes a good table: on any
-fetch failure or empty result the existing README block is left untouched.
+A failed or empty fetch preserves the last-known-good README block and returns
+a non-zero exit status so CI reports a degraded sync rather than false success.
 
-Local preview (no README write):  python scripts/zenodo_sync.py --gen-only
+Local preview (no README write): python scripts/zenodo_sync.py --gen-only
 """
 import json
 import os
@@ -21,7 +20,7 @@ from datetime import datetime, timezone
 
 OWNER_ID = os.environ.get("ZENODO_OWNER_ID", "1912072")
 API = "https://zenodo.org/api/records/"
-PAGE_SIZE = 25  # unauthenticated page-size cap; paginate past it
+PAGE_SIZE = 25
 
 BEGIN = "<!-- ZENODO:BEGIN -->"
 END = "<!-- ZENODO:END -->"
@@ -42,8 +41,8 @@ def fetch_all() -> list[dict]:
         req = urllib.request.Request(
             f"{API}?{qs}", headers={"User-Agent": "phantomtape-zenodo-sync"}
         )
-        with urllib.request.urlopen(req, timeout=30) as r:
-            data = json.loads(r.read().decode("utf-8"))
+        with urllib.request.urlopen(req, timeout=30) as response:
+            data = json.loads(response.read().decode("utf-8"))
         hits = data["hits"]["hits"]
         records.extend(hits)
         total = data["hits"]["total"]
@@ -55,11 +54,11 @@ def fetch_all() -> list[dict]:
 
 def build_block(records: list[dict], date_utc: str) -> str:
     rows = []
-    for h in sorted(records, key=lambda x: x["id"], reverse=True):
-        md = h.get("metadata", {})
-        title = re.sub(r"\s+", " ", md.get("title") or "").strip().replace("|", "\\|")
-        doi = md.get("doi") or f"10.5281/zenodo.{h['id']}"
-        rows.append(f"| {h['id']} | {title} | [{doi}](https://doi.org/{doi}) |")
+    for hit in sorted(records, key=lambda item: item["id"], reverse=True):
+        metadata = hit.get("metadata", {})
+        title = re.sub(r"\s+", " ", metadata.get("title") or "").strip().replace("|", "\\|")
+        doi = metadata.get("doi") or f"10.5281/zenodo.{hit['id']}"
+        rows.append(f"| {hit['id']} | {title} | [{doi}](https://doi.org/{doi}) |")
 
     return "\n".join(
         [
@@ -87,7 +86,7 @@ def replace_block(readme: str, block: str) -> str | None:
     pattern = re.escape(BEGIN) + r".*?" + re.escape(END)
     if not re.search(pattern, readme, flags=re.DOTALL):
         return None
-    return re.sub(pattern, block, readme, flags=re.DOTALL)
+    return re.sub(pattern, lambda _match: block, readme, flags=re.DOTALL)
 
 
 def main() -> int:
@@ -96,14 +95,20 @@ def main() -> int:
     try:
         records = fetch_all()
     except Exception as exc:
-        # fail open: keep the last known-good table rather than wiping it
-        print(f"[zenodo] fetch failed ({exc}); README left untouched", file=sys.stderr)
-        return 0
+        print(
+            f"[zenodo] fetch failed ({type(exc).__name__}: {exc}); "
+            "README left untouched; sync status is degraded",
+            file=sys.stderr,
+        )
+        return 2
 
     if not records:
-        print("[zenodo] zero records returned (API glitch or empty account); "
-              "README left untouched", file=sys.stderr)
-        return 0
+        print(
+            "[zenodo] zero records returned (API failure or empty account); "
+            "README left untouched; sync status is degraded",
+            file=sys.stderr,
+        )
+        return 2
 
     block = build_block(records, date_utc)
 
@@ -116,8 +121,11 @@ def main() -> int:
 
     updated = replace_block(readme, block)
     if updated is None:
-        print("[zenodo] ZENODO markers not found in README.md — add "
-              f"{BEGIN} / {END} around the archive section", file=sys.stderr)
+        print(
+            "[zenodo] ZENODO markers not found in README.md — add "
+            f"{BEGIN} / {END} around the archive section",
+            file=sys.stderr,
+        )
         return 1
 
     if updated != readme:
