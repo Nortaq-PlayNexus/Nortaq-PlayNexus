@@ -6,6 +6,9 @@ on:
   schedule:
     - cron: "17 3 * * *"
   workflow_dispatch:
+  pull_request:
+    branches: [main]
+    paths: ["scripts/zenodo_sync.py", "tests/**", ".github/workflows/rebroadcast.yml"]
   push:
     branches: [main]
     paths: ["scripts/rebroadcast.py", "scripts/generate_assets.py", "scripts/crt_equalizer.py", "scripts/zenodo_sync.py"]
