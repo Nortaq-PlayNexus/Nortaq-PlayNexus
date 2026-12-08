@@ -1,8 +1,7 @@
 name: Rebroadcast
 # The profile re-transmits itself: every night it pulls the owner's live
 # public facts, rebuilds the dynamic block in README.md, generates all new
-# assets (constellation, genome, DNA cards, intelligence report, CRT equalizer),
-# and deploys Mission Control to GitHub Pages.
+# assets, and deploys Mission Control to GitHub Pages.
 on:
   schedule:
     - cron: "17 3 * * *"
@@ -11,10 +10,9 @@ on:
     branches: [main]
     paths: ["scripts/rebroadcast.py", "scripts/generate_assets.py", "scripts/crt_equalizer.py", "scripts/zenodo_sync.py"]
 
+# Jobs opt into only the permissions they require.
 permissions:
-  contents: write
-  pages: write
-  id-token: write
+  contents: read
 
 concurrency:
   group: pages
@@ -24,6 +22,8 @@ jobs:
   rebroadcast:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    permissions:
+      contents: write
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -49,23 +49,43 @@ jobs:
       - name: Commit and push
         shell: bash
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md assets/generated/ assets/crt-equalizer.svg
-          if git diff --cached --quiet; then echo "transmission unchanged"; exit 0; fi
+          if git diff --cached --quiet; then
+            echo "transmission unchanged"
+            exit 0
+          fi
           git commit -m "rebroadcast: transmission refreshed + assets regenerated"
-          for i in 1 2 3; do
-            if git push; then break; fi
-            git pull --rebase --autostash || true
+          pushed=0
+          for attempt in 1 2 3; do
+            if git push; then
+              pushed=1
+              break
+            fi
+            if [ "$attempt" -lt 3 ]; then
+              echo "Push attempt $attempt failed; rebasing on the latest remote."
+              git pull --rebase
+            fi
           done
+          if [ "$pushed" -ne 1 ]; then
+            echo "::error::Push failed after three attempts."
+            exit 1
+          fi
 
       - name: Show what changed
-        run: git show --stat --oneline HEAD || true
+        run: git show --stat --oneline HEAD
 
   deploy-pages:
     needs: rebroadcast
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     steps:
       - name: Checkout
         uses: actions/checkout@v4
