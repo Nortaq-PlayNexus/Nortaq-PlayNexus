@@ -2,14 +2,12 @@
 │ CURRENT OBSESSION              │
 ├────────────────────────────────┤
 │
+│  TypeScript                    │
 │  HTML                          │
 │  Python                        │
-│  JavaScript                    │
-│  TypeScript                    │
-│  Go                            │
-│  #desktop-app                  │
-│  #javascript                   │
-│  #webgl                        │
+│  #typescript                   │
+│  #audio                        │
+│  #configuration                │
 │
 │ STATUS: OBSESSED               │
 ╰────────────────────────────────╯

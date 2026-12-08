@@ -3,7 +3,7 @@
 ║       PHANTOMTAPE SIGNAL WEATHER     ║
 ╠══════════════════════════════════════╣
 ║                                      ║
-║  ACTIVITY       ██████████░░   90%    ║
+║  ACTIVITY       ██████████░░   91%    ║
 ║  MOMENTUM       ████████░░░░   72%    ║
 ║  BUILD PRESSURE ████████████  100%    ║
 ║  CHAOS INDEX    ████████████  100%    ║

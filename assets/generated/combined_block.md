@@ -5,7 +5,7 @@
 ║       PHANTOMTAPE SIGNAL WEATHER     ║
 ╠══════════════════════════════════════╣
 ║                                      ║
-║  ACTIVITY       ██████████░░   90%    ║
+║  ACTIVITY       ██████████░░   91%    ║
 ║  MOMENTUM       ████████░░░░   72%    ║
 ║  BUILD PRESSURE ████████████  100%    ║
 ║  CHAOS INDEX    ████████████  100%    ║
@@ -68,7 +68,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AI                                      │
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 0   │
-│ STATUS █████████░  97%     │
+│ STATUS █████████░  94%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP]                        │
@@ -84,7 +84,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AUDIO · BROADCAST · DESKTOP-APP · DJ    │
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 0   │
-│ STATUS ████████░░  88%     │
+│ STATUS ████████░░  85%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/rust-outpost-dj-9d]                        │
@@ -100,10 +100,26 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AUTOMATION · ENTERPRISE · MODERNIZATION · OPEN-SOURCE│
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 10  │
-│ STATUS ████████░░  85%     │
+│ STATUS ████████░░  82%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/osmp]                        │
+╰──────────────────────────────────────────╯
+```
+
+```
+╭──────────────────────────────────────────╮
+│ ◉ PLAYNEXUS-FOUNDRY                     │
+│                                          │
+│ Web-based game-server command and configuration forg│
+│                                          │
+│ CONFIGURATION · GAME-DEVELOPMENT · GAME-MANAGEMENT · GAME-SERVERS│
+│                                          │
+│ STARS  0     FORKS  0     ISSUES 0   │
+│ STATUS ██████████ 100%     │
+│ MATURITY ██░░░░░░░░            │
+│                                          │
+│ [https://github.com/Nortaq-PlayNexus/PlayNexus-Foundry]                        │
 ╰──────────────────────────────────────────╯
 ```
 
@@ -116,58 +132,42 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ EARTH                                   │
 │                                          │
 │ STARS  0     FORKS  0     ISSUES 0   │
-│ STATUS █████████░  97%     │
+│ STATUS █████████░  94%     │
 │ MATURITY ██░░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/EPSTEIN-FILES-ARCHIVE]                        │
 ╰──────────────────────────────────────────╯
 ```
 
-```
-╭──────────────────────────────────────────╮
-│ ◉ THRESHOLD                             │
-│                                          │
-│ THRESHOLD — browser first-person liminal-horror prot│
-│                                          │
-│ AMBIENTCG · BROWSER-GAME · FIRST-PERSON · GAME-PROTOTYPE│
-│                                          │
-│ STARS  1     FORKS  0     ISSUES 6   │
-│ STATUS █████░░░░░  58%     │
-│ MATURITY ███░░░░░░░            │
-│                                          │
-│ [https://github.com/Nortaq-PlayNexus/threshold]                        │
-╰──────────────────────────────────────────╯
-```
-
 ```text
 PHANTOMTAPE // NIGHTLY INTELLIGENCE REPORT
-20261207
+20261208
 
 NEW REPOSITORIES ........ 105
-CONTRIBUTIONS (YR) ...... 1363
+CONTRIBUTIONS (YR) ...... 1369
 REPOSITORIES ............ 105
 LANGUAGES ............... 10
 TOTAL STARS ............. 52
 
 MOST ACTIVE (7 DAYS):
-  01 Nortaq-PlayNexus               0d ago
-  02 BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP 1d ago
-  03 EPSTEIN-FILES-ARCHIVE          1d ago
-  04 rust-outpost-dj-9d             4d ago
-  05 osmp                           5d ago
+  01 PlayNexus-Foundry              0d ago
+  02 Nortaq-PlayNexus               0d ago
+  03 BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP 2d ago
+  04 EPSTEIN-FILES-ARCHIVE          2d ago
+  05 rust-outpost-dj-9d             5d ago
 
 SIGNAL WEATHER:
-  ACTIVITY       ██████████░░  90%
+  ACTIVITY       ██████████░░  91%
   CHAOS INDEX    ████████████  100%
 
 ANOMALIES:
-  [!] aieval-lab -- no activity for 36 days
-  [!] consciousness-indicator-battery -- no activity for 37 days
-  [!] episodic-memory -- no activity for 37 days
+  [!] aieval-lab -- no activity for 37 days
+  [!] consciousness-indicator-battery -- no activity for 38 days
+  [!] episodic-memory -- no activity for 38 days
 
 FORECAST:
   HIGH development activity
-  14 repositories active in last 14 days
+  8 repositories active in last 14 days
 
 ```
 
@@ -183,7 +183,7 @@ FORECAST:
 ║ BUILD ...............● PASS    ║
 ║ DOCUMENTATION .......● PASS    ║
 ║                                ║
-║ LAST AUDIT          20261207  ║
+║ LAST AUDIT          20261208  ║
 ╚════════════════════════════════╝
 ```
 
@@ -191,14 +191,12 @@ FORECAST:
 │ CURRENT OBSESSION              │
 ├────────────────────────────────┤
 │
+│  TypeScript                    │
 │  HTML                          │
 │  Python                        │
-│  JavaScript                    │
-│  TypeScript                    │
-│  Go                            │
-│  #desktop-app                  │
-│  #javascript                   │
-│  #webgl                        │
+│  #typescript                   │
+│  #audio                        │
+│  #configuration                │
 │
 │ STATUS: OBSESSED               │
 ╰────────────────────────────────╯
@@ -213,8 +211,8 @@ FORECAST:
 ```text
 WHILE YOU WERE AWAY...
 
-  +3 repositories modified
-  +1363 contributions (rolling year)
+  +4 repositories modified
+  +1369 contributions (rolling year)
   +105 new experiments this year
   +105 total transmissions
 
@@ -224,29 +222,29 @@ WHILE YOU WERE AWAY...
 ```text
 PROJECT LIFECYCLE
 
-  PROTOTYPE (49)
-    ├─ NASA-Anomaly-Scanner
-    ├─ jfujhgv
-    ├─ ark-arena-architect
-    ├─ ark-mechanics-research-system
-    ├─ omeil
-    └─ ... +44 more
+  PROTOTYPE (56)
+    ├─ threshold
+    ├─ derceto-1992
+    ├─ ark-omnisuite
+    ├─ RelayStudio
+    ├─ LoopBridge
+    └─ ... +51 more
 
-  ACTIVE (14)
+  ACTIVE (8)
+    ├─ PlayNexus-Foundry
     ├─ Nortaq-PlayNexus
     ├─ BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP
     ├─ EPSTEIN-FILES-ARCHIVE
     ├─ rust-outpost-dj-9d
-    ├─ osmp
-    └─ ... +9 more
+    └─ ... +3 more
 
-  MAINTENANCE (41)
+  MAINTENANCE (40)
     ├─ dark-web-monitoring
     ├─ reports
     ├─ alien-image-investigation
     ├─ orion-sentinel-ai
     ├─ aurora-audio-engine
-    └─ ... +36 more
+    └─ ... +35 more
 
   ARCHIVED (1)
     ├─ ark-ini-manager
