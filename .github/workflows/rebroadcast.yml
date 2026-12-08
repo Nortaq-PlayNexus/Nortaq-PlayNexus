@@ -43,6 +43,9 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Test Zenodo sync failure contract
+        run: python3 -m unittest discover -s tests -v
+
       - name: Sync Zenodo archive table
         run: python3 scripts/zenodo_sync.py
 
