@@ -6,11 +6,27 @@
 │                                          │
 │ AUDIO · TYPESCRIPT                      │
 │                                          │
-│ STARS  1     FORKS  0     ISSUES 1   │
+│ STARS  1     FORKS  0     ISSUES 2   │
 │ STATUS ██████████ 100%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/Nortaq-PlayNexus]                        │
+╰──────────────────────────────────────────╯
+```
+
+```
+╭──────────────────────────────────────────╮
+│ ◉ SECUREVAULT                           │
+│                                          │
+│ Local-first, hardware-backed password manager for Wi│
+│                                          │
+│ AES-GCM · ARGON2 · CSHARP · ENCRYPTION  │
+│                                          │
+│ STARS  1     FORKS  0     ISSUES 11  │
+│ STATUS █████████░  97%     │
+│ MATURITY ███░░░░░░░            │
+│                                          │
+│ [https://github.com/Nortaq-PlayNexus/SecureVault]                        │
 ╰──────────────────────────────────────────╯
 ```
 
@@ -23,7 +39,7 @@
 │ AI                                      │
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 0   │
-│ STATUS █████████░  94%     │
+│ STATUS █████████░  91%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP]                        │
@@ -39,7 +55,7 @@
 │ AUDIO · BROADCAST · DESKTOP-APP · DJ    │
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 0   │
-│ STATUS ████████░░  85%     │
+│ STATUS ████████░░  82%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/rust-outpost-dj-9d]                        │
@@ -55,7 +71,7 @@
 │ AUTOMATION · ENTERPRISE · MODERNIZATION · OPEN-SOURCE│
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 10  │
-│ STATUS ████████░░  82%     │
+│ STATUS ███████░░░  79%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/osmp]                        │
@@ -64,32 +80,16 @@
 
 ```
 ╭──────────────────────────────────────────╮
-│ ◉ PLAYNEXUS-FOUNDRY                     │
+│ ◉ NEXUS-AGENT-X                         │
 │                                          │
-│ Web-based game-server command and configuration forg│
+│ Local Autonomous AI Operating System — Ollama is the│
 │                                          │
-│ CONFIGURATION · GAME-DEVELOPMENT · GAME-MANAGEMENT · GAME-SERVERS│
+│ AGENT-OS · AI · AI-AGENTS · AUTONOMOUS  │
 │                                          │
-│ STARS  0     FORKS  0     ISSUES 0   │
-│ STATUS ██████████ 100%     │
+│ STARS  0     FORKS  0     ISSUES 1   │
+│ STATUS █████████░  97%     │
 │ MATURITY ██░░░░░░░░            │
 │                                          │
-│ [https://github.com/Nortaq-PlayNexus/PlayNexus-Foundry]                        │
-╰──────────────────────────────────────────╯
-```
-
-```
-╭──────────────────────────────────────────╮
-│ ◉ EPSTEIN-FILES-ARCHIVE                 │
-│                                          │
-│ Source-first archive of the Epstein record: SDNY uns│
-│                                          │
-│ EARTH                                   │
-│                                          │
-│ STARS  0     FORKS  0     ISSUES 0   │
-│ STATUS █████████░  94%     │
-│ MATURITY ██░░░░░░░░            │
-│                                          │
-│ [https://github.com/Nortaq-PlayNexus/EPSTEIN-FILES-ARCHIVE]                        │
+│ [https://github.com/Nortaq-PlayNexus/nexus-agent-x]                        │
 ╰──────────────────────────────────────────╯
 ```

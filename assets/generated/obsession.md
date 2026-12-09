@@ -5,9 +5,10 @@
 │  TypeScript                    │
 │  HTML                          │
 │  Python                        │
+│  C#                            │
 │  #typescript                   │
 │  #audio                        │
-│  #configuration                │
+│  #offline-first                │
 │
 │ STATUS: OBSESSED               │
 ╰────────────────────────────────╯
