@@ -1,28 +1,28 @@
 ```text
 PHANTOMTAPE // NIGHTLY INTELLIGENCE REPORT
-20261209
+20261210
 
 NEW REPOSITORIES ........ 105
-CONTRIBUTIONS (YR) ...... 1374
+CONTRIBUTIONS (YR) ...... 1375
 REPOSITORIES ............ 105
 LANGUAGES ............... 10
 TOTAL STARS ............. 52
 
 MOST ACTIVE (7 DAYS):
   01 Nortaq-PlayNexus               0d ago
-  02 SecureVault                    1d ago
-  03 nexus-agent-x                  1d ago
-  04 PlayNexus-Foundry              1d ago
-  05 BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP 3d ago
+  02 SecureVault                    2d ago
+  03 nexus-agent-x                  2d ago
+  04 PlayNexus-Foundry              2d ago
+  05 BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP 4d ago
 
 SIGNAL WEATHER:
   ACTIVITY       ██████████░░  91%
   CHAOS INDEX    ████████████  100%
 
 ANOMALIES:
-  [!] aieval-lab -- no activity for 38 days
-  [!] consciousness-indicator-battery -- no activity for 39 days
-  [!] episodic-memory -- no activity for 39 days
+  [!] signal-arena -- no activity for 31 days
+  [!] ScientificTimeMachine -- no activity for 31 days
+  [!] paradigm-zero -- no activity for 31 days
 
 FORECAST:
   HIGH development activity

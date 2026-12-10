@@ -106,19 +106,19 @@
 <text x="52" y="777" fill="#E8E8E8" font-size="9">ScientificDiscoveryLab</text>
 <text x="660" y="777" fill="#8A8A8A" font-size="9">Python</text>
 <line x1="40" y1="780" x2="40" y2="802" stroke="#B8FF1E" stroke-width="1" opacity="0.4"/>
-<circle cx="40" cy="802" r="3" fill="#FFC430"/>
+<circle cx="40" cy="802" r="3" fill="#8A8A8A"/>
 <text x="52" y="805" fill="#E8E8E8" font-size="9">signal-arena</text>
 <text x="660" y="805" fill="#8A8A8A" font-size="9">TypeScript</text>
 <line x1="40" y1="808" x2="40" y2="830" stroke="#B8FF1E" stroke-width="1" opacity="0.4"/>
-<circle cx="40" cy="830" r="3" fill="#FFC430"/>
+<circle cx="40" cy="830" r="3" fill="#8A8A8A"/>
 <text x="52" y="833" fill="#E8E8E8" font-size="9">epistemic-engine</text>
 <text x="660" y="833" fill="#8A8A8A" font-size="9">Python</text>
 <line x1="40" y1="836" x2="40" y2="858" stroke="#B8FF1E" stroke-width="1" opacity="0.4"/>
-<circle cx="40" cy="858" r="3" fill="#FFC430"/>
+<circle cx="40" cy="858" r="3" fill="#8A8A8A"/>
 <text x="52" y="861" fill="#E8E8E8" font-size="9">causality-engine</text>
 <text x="660" y="861" fill="#8A8A8A" font-size="9">Python</text>
 <line x1="40" y1="864" x2="40" y2="886" stroke="#B8FF1E" stroke-width="1" opacity="0.4"/>
-<circle cx="40" cy="886" r="3" fill="#FFC430"/>
+<circle cx="40" cy="886" r="3" fill="#8A8A8A"/>
 <text x="52" y="889" fill="#E8E8E8" font-size="9">procedural-world-generation-studio</text>
 <text x="660" y="889" fill="#8A8A8A" font-size="9">TypeScript</text>
 <line x1="40" y1="892" x2="40" y2="914" stroke="#B8FF1E" stroke-width="1" opacity="0.4"/>
@@ -342,11 +342,11 @@
 <text x="52" y="2457" fill="#E8E8E8" font-size="9">resourcegather</text>
 <text x="660" y="2457" fill="#8A8A8A" font-size="9">Python</text>
 <line x1="40" y1="2460" x2="40" y2="2482" stroke="#9B59B6" stroke-width="1" opacity="0.4"/>
-<circle cx="40" cy="2482" r="3" fill="#FFC430"/>
+<circle cx="40" cy="2482" r="3" fill="#8A8A8A"/>
 <text x="52" y="2485" fill="#E8E8E8" font-size="9">ScientificTimeMachine</text>
 <text x="660" y="2485" fill="#8A8A8A" font-size="9">Python</text>
 <line x1="40" y1="2488" x2="40" y2="2510" stroke="#9B59B6" stroke-width="1" opacity="0.4"/>
-<circle cx="40" cy="2510" r="3" fill="#FFC430"/>
+<circle cx="40" cy="2510" r="3" fill="#8A8A8A"/>
 <text x="52" y="2513" fill="#E8E8E8" font-size="9">paradigm-zero</text>
 <text x="660" y="2513" fill="#8A8A8A" font-size="9">Python</text>
 <line x1="40" y1="2516" x2="40" y2="2538" stroke="#9B59B6" stroke-width="1" opacity="0.4"/>
@@ -384,11 +384,11 @@
 <circle cx="40" cy="2762" r="5" fill="#E8E8E8"/>
 <text x="52" y="2766" fill="#E8E8E8" font-size="11" font-weight="bold">^ LANG (11)</text>
 <line x1="40" y1="2768" x2="40" y2="2790" stroke="#E8E8E8" stroke-width="1" opacity="0.4"/>
-<circle cx="40" cy="2790" r="3" fill="#B8FF1E"/>
+<circle cx="40" cy="2790" r="3" fill="#FFC430"/>
 <text x="52" y="2793" fill="#E8E8E8" font-size="9">osmp</text>
 <text x="660" y="2793" fill="#8A8A8A" font-size="9">TypeScript</text>
 <line x1="40" y1="2796" x2="40" y2="2818" stroke="#E8E8E8" stroke-width="1" opacity="0.4"/>
-<circle cx="40" cy="2818" r="3" fill="#FFC430"/>
+<circle cx="40" cy="2818" r="3" fill="#8A8A8A"/>
 <text x="52" y="2821" fill="#E8E8E8" font-size="9">omniverse-scientific-discovery-engine</text>
 <text x="660" y="2821" fill="#8A8A8A" font-size="9">TypeScript</text>
 <line x1="40" y1="2824" x2="40" y2="2846" stroke="#E8E8E8" stroke-width="1" opacity="0.4"/>
