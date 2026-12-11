@@ -1,29 +1,29 @@
 ```text
 PROJECT LIFECYCLE
 
-  PROTOTYPE (46)
+  PROTOTYPE (45)
     ├─ threshold
     ├─ derceto-1992
     ├─ ark-omnisuite
     ├─ RelayStudio
     ├─ LoopBridge
-    └─ ... +41 more
+    └─ ... +40 more
 
-  ACTIVE (10)
+  ACTIVE (11)
+    ├─ uap-ufo-archive
     ├─ Nortaq-PlayNexus
     ├─ SecureVault
     ├─ nexus-agent-x
     ├─ PlayNexus-Foundry
-    ├─ BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP
-    └─ ... +5 more
+    └─ ... +6 more
 
-  MAINTENANCE (48)
+  MAINTENANCE (49)
+    ├─ nasa-investigation
     ├─ FreeStack
     ├─ RustVoiceBooster
     ├─ triangle-unity
     ├─ dmt-laser-code-analysis
-    ├─ xbox-one-research
-    └─ ... +43 more
+    └─ ... +44 more
 
   ARCHIVED (1)
     ├─ ark-ini-manager
