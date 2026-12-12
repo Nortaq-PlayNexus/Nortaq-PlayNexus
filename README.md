@@ -242,7 +242,7 @@ Full list of published Zenodo records (auto-synced from my account):
 | 23132746 | ScientificDiscoveryLab investigation: Vortex density in random wave fields | [10.5281/zenodo.23132746](https://doi.org/10.5281/zenodo.23132746) |
 | 23132744 | ScientificDiscoveryLab investigation: Speckle contrast law | [10.5281/zenodo.23132744](https://doi.org/10.5281/zenodo.23132744) |
 
-<sup>ZENODO ARCHIVE · 29 RECORDS · SYNCED 2026-12-11 UTC · rebuilt by scripts/zenodo_sync.py · owner 1912072</sup>
+<sup>ZENODO ARCHIVE · 29 RECORDS · SYNCED 2026-12-12 UTC · rebuilt by scripts/zenodo_sync.py · owner 1912072</sup>
 
 Zenodo profile: https://zenodo.org/search?q=owners:1912072
 
@@ -375,9 +375,9 @@ The real-time 53-week signal strip, system metrics, the verifiable **SIGNAL HASH
 ```text
 ┌─ TRANSMISSION STATUS ─────────────────────────────┐
 │ GITHUB ........... ONLINE      REPOS .............  106 │
-│ CONTRIBUTIONS ..... 1382    FOLLOWERS ..........    2 │
-│ UPLINK AGE ........  133 DAYS │
-│ SIGNAL HASH ....... 709D21   SIGNAL ......... #######=........  47%  PHASE 01 │
+│ CONTRIBUTIONS ..... 1509    FOLLOWERS ..........    2 │
+│ UPLINK AGE ........  134 DAYS │
+│ SIGNAL HASH ....... D5BCE9   SIGNAL ......... #########=......  69%  PHASE 01 │
 └──────────────────────────────────────────────────────┘
 
 // SIGNAL ACTIVITY -- REAL-TIME WEEK STRIP (LIVE DATA)
@@ -386,15 +386,15 @@ The real-time 53-week signal strip, system metrics, the verifiable **SIGNAL HASH
    LOW ───────────────────────────────────────────── HIGH
 
 // SYSTEM METRICS -- SNAPSHOT (AUDITABLE)
-CONTRIBUTIONS ...... 1382
+CONTRIBUTIONS ...... 1509
 REPOSITORIES ....... 106
 FOLLOWERS .......... 2
-COLLECTED STARS .... 51
-BROADCASTING FOR ... 133 DAYS (SINCE 2026-07-31 UTC)
+COLLECTED STARS .... 52
+BROADCASTING FOR ... 134 DAYS (SINCE 2026-07-31 UTC)
 
 // RECENT CATCHES -- LAST 3 PUSHES
-  uap-ufo-archive              PUSHED 2026-12-11
-  Nortaq-PlayNexus             PUSHED 2026-12-11
+  uap-ufo-archive              PUSHED 2026-12-12
+  Nortaq-PlayNexus             PUSHED 2026-12-12
   SecureVault                  PUSHED 2026-12-08
 
 // BROADCAST SCHEDULE -- REAL WORKFLOW CRONS
@@ -508,7 +508,7 @@ COFFEE ........ REQUIRED
   agency-swarm                     Python       *0
   sqlalchemy-history               Python       *0
   register                         JavaScript   *0
-  hexstrike-ai                     Python       *0
+  hexstrike-ai                     Python       *1
   Scaffold                         PHP          *0
   Brainarr                         C#           *0
   recovar                          Python       *1
@@ -519,7 +519,7 @@ COFFEE ........ REQUIRED
 ```
 </details>
 
-<sup>LAST REBROADCAST 20261211 UTC . data source: GRAPHQL . hash salt public in docs/how-to-verify.md</sup>
+<sup>LAST REBROADCAST 20261212 UTC . data source: GRAPHQL . hash salt public in docs/how-to-verify.md</sup>
 
 <!-- REBROADCAST:END -->
 
@@ -538,7 +538,7 @@ All generated nightly from real GitHub API data by `scripts/generate_assets.py`.
 ║       PHANTOMTAPE SIGNAL WEATHER     ║
 ╠══════════════════════════════════════╣
 ║                                      ║
-║  ACTIVITY       ███████████░   92%    ║
+║  ACTIVITY       ████████████  100%    ║
 ║  MOMENTUM       ██████████░░   84%    ║
 ║  BUILD PRESSURE ████████████  100%    ║
 ║  CHAOS INDEX    ████████████  100%    ║
@@ -601,7 +601,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AES-GCM · ARGON2 · CSHARP · ENCRYPTION  │
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 11  │
-│ STATUS █████████░  91%     │
+│ STATUS ████████░░  88%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/SecureVault]                        │
@@ -617,7 +617,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AI                                      │
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 0   │
-│ STATUS ████████░░  85%     │
+│ STATUS ████████░░  82%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP]                        │
@@ -633,26 +633,10 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AUDIO · BROADCAST · DESKTOP-APP · DJ    │
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 0   │
-│ STATUS ███████░░░  76%     │
-│ MATURITY ███░░░░░░░            │
-│                                          │
-│ [https://github.com/Nortaq-PlayNexus/rust-outpost-dj-9d]                        │
-╰──────────────────────────────────────────╯
-```
-
-```
-╭──────────────────────────────────────────╮
-│ ◉ OSMP                                  │
-│                                          │
-│ Open Source Modernization Platform - an autonomous e│
-│                                          │
-│ AUTOMATION · ENTERPRISE · MODERNIZATION · OPEN-SOURCE│
-│                                          │
-│ STARS  1     FORKS  0     ISSUES 10  │
 │ STATUS ███████░░░  73%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
-│ [https://github.com/Nortaq-PlayNexus/osmp]                        │
+│ [https://github.com/Nortaq-PlayNexus/rust-outpost-dj-9d]                        │
 ╰──────────────────────────────────────────╯
 ```
 
@@ -672,31 +656,47 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 ╰──────────────────────────────────────────╯
 ```
 
+```
+╭──────────────────────────────────────────╮
+│ ◉ OSMP                                  │
+│                                          │
+│ Open Source Modernization Platform - an autonomous e│
+│                                          │
+│ AUTOMATION · ENTERPRISE · MODERNIZATION · OPEN-SOURCE│
+│                                          │
+│ STARS  1     FORKS  0     ISSUES 10  │
+│ STATUS ███████░░░  70%     │
+│ MATURITY ███░░░░░░░            │
+│                                          │
+│ [https://github.com/Nortaq-PlayNexus/osmp]                        │
+╰──────────────────────────────────────────╯
+```
+
 ```text
 PHANTOMTAPE // NIGHTLY INTELLIGENCE REPORT
-20261211
+20261212
 
 NEW REPOSITORIES ........ 106
-CONTRIBUTIONS (YR) ...... 1382
+CONTRIBUTIONS (YR) ...... 1509
 REPOSITORIES ............ 106
 LANGUAGES ............... 10
-TOTAL STARS ............. 52
+TOTAL STARS ............. 53
 
 MOST ACTIVE (7 DAYS):
   01 uap-ufo-archive                0d ago
   02 Nortaq-PlayNexus               0d ago
-  03 SecureVault                    3d ago
-  04 nexus-agent-x                  3d ago
-  05 PlayNexus-Foundry              3d ago
+  03 SecureVault                    4d ago
+  04 nexus-agent-x                  4d ago
+  05 PlayNexus-Foundry              4d ago
 
 SIGNAL WEATHER:
-  ACTIVITY       ███████████░  92%
+  ACTIVITY       ████████████  100%
   CHAOS INDEX    ████████████  100%
 
 ANOMALIES:
-  [!] ark-arena-architect -- no activity for 31 days
-  [!] ark-mechanics-research-system -- no activity for 31 days
-  [!] omeil -- no activity for 31 days
+  [!] ark-arena-architect -- no activity for 32 days
+  [!] ark-mechanics-research-system -- no activity for 32 days
+  [!] omeil -- no activity for 32 days
 
 FORECAST:
   HIGH development activity
@@ -716,7 +716,7 @@ FORECAST:
 ║ BUILD ...............● PASS    ║
 ║ DOCUMENTATION .......● PASS    ║
 ║                                ║
-║ LAST AUDIT          20261211  ║
+║ LAST AUDIT          20261212  ║
 ╚════════════════════════════════╝
 ```
 
@@ -745,8 +745,8 @@ FORECAST:
 ```text
 WHILE YOU WERE AWAY...
 
-  +5 repositories modified
-  +1382 contributions (rolling year)
+  +2 repositories modified
+  +1509 contributions (rolling year)
   +106 new experiments this year
   +106 total transmissions
 
