@@ -9,13 +9,13 @@ PROJECT LIFECYCLE
     ├─ LoopBridge
     └─ ... +40 more
 
-  ACTIVE (11)
-    ├─ uap-ufo-archive
+  ACTIVE (12)
+    ├─ Black-Vault-s
     ├─ Nortaq-PlayNexus
+    ├─ uap-ufo-archive
     ├─ SecureVault
     ├─ nexus-agent-x
-    ├─ PlayNexus-Foundry
-    └─ ... +6 more
+    └─ ... +7 more
 
   MAINTENANCE (49)
     ├─ nasa-investigation

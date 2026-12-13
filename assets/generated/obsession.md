@@ -5,6 +5,7 @@
 │  TypeScript                    │
 │  HTML                          │
 │  Python                        │
+│  CSS                           │
 │  C#                            │
 │  #typescript                   │
 │  #audio                        │
