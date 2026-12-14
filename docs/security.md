@@ -1,21 +1,41 @@
 # Security notes
 
-1. **No tokens in the repository.** Not in README, workflows, or scripts. The only
-   credential material used is GitHub's built-in `secrets.GITHUB_TOKEN`, injected at
-   runtime by the runner and never printed.
-2. **Least privilege:** workflows declare `permissions: contents: write` for their repo
-   only; they cannot read other repos or actions secrets they don't need.
-3. **No output leakage:** scripts read `GH_TOKEN`/`GITHUB_TOKEN` from the environment and
-   never log its value. No workflow prints `secrets.*`.
-4. **Public facts only:** rebroadcast fetches public profile/repo data. It writes
-   contributions back into the README — the same number shown on the public profile.
-5. **The SIGNAL HASH carries no secret:** its salt is fixed and published; it exists to
-   prove freshness, not to hide anything.
-6. **If a future dependency needs a real secret** (e.g., a music-streaming integration),
-   it goes in Settings → Secrets and variables → Actions, as `PROFILE_TOKEN` or similar,
-   referenced only as `${{ secrets.X }}` and documented here.
-7. **Workflow audits:** a `trufflehog`/`gitleaks` pass can be added to rebroadcast.yml to
-   hard-block accidental secret pushes. Recommended before enabling premium features.
+## Credential handling
 
-Scan check from `docs/launch-check.md` is the gate: no token/key/secret strings anywhere
-except documentation examples.
+1. **No committed credentials.** GitHub Actions uses the built-in
+   `secrets.GITHUB_TOKEN` where required. It is supplied at runtime and must never
+   be printed or written to repository files. This statement does not claim that
+   ephemeral Actions tokens or connected-MCP credentials do not exist.
+2. **Least privilege.** The Rebroadcast job receives `contents: write` because it
+   commits generated profile assets. The Pages deployment job receives
+   `contents: read`, `pages: write`, and `id-token: write`. Other jobs inherit
+   the workflow's read-only `contents` permission.
+3. **No output leakage.** Scripts may read `GH_TOKEN` or `GITHUB_TOKEN` from the
+   environment but must never log credential values. Workflows must not echo
+   `${{ secrets.* }}`.
+4. **Public facts only.** Rebroadcast fetches public profile/repository data.
+   Generated contributions must not include private repository contents.
+5. **SIGNAL HASH.** Its salt is fixed and public. It is a freshness/integrity
+   marker, not a secret or password hash.
+6. **Future credentials.** Any additional credential must be stored in GitHub
+   Actions Secrets or an appropriate external secret manager, scoped to the
+   minimum required permissions and documented without disclosing its value.
+
+## Secret scanning status
+
+Automated full-history secret scanning and GitHub push protection have **not
+been verified as enabled** by this repository audit. Do not interpret the
+absence of a finding in a limited scan as proof that repository history is
+clean. Enable and verify GitHub secret scanning/push protection where available,
+and run a full-history Gitleaks scan before treating this repository as cleared.
+Any confirmed credential must be revoked by its owner and investigated; do not
+rewrite history automatically.
+
+## Workflow maintenance
+
+- Keep workflow permissions job-scoped and minimal.
+- Pin third-party Actions to verified full commit SHAs before treating the
+  workflow supply chain as fully hardened. Current action references still use
+  version tags; SHA pinning remains an open hardening item.
+- Review workflow changes alongside this document so the description stays
+  aligned with the actual YAML.
