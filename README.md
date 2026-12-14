@@ -242,7 +242,7 @@ Full list of published Zenodo records (auto-synced from my account):
 | 23132746 | ScientificDiscoveryLab investigation: Vortex density in random wave fields | [10.5281/zenodo.23132746](https://doi.org/10.5281/zenodo.23132746) |
 | 23132744 | ScientificDiscoveryLab investigation: Speckle contrast law | [10.5281/zenodo.23132744](https://doi.org/10.5281/zenodo.23132744) |
 
-<sup>ZENODO ARCHIVE · 29 RECORDS · SYNCED 2026-12-13 UTC · rebuilt by scripts/zenodo_sync.py · owner 1912072</sup>
+<sup>ZENODO ARCHIVE · 29 RECORDS · SYNCED 2026-12-14 UTC · rebuilt by scripts/zenodo_sync.py · owner 1912072</sup>
 
 Zenodo profile: https://zenodo.org/search?q=owners:1912072
 
@@ -374,28 +374,28 @@ The real-time 53-week signal strip, system metrics, the verifiable **SIGNAL HASH
 
 ```text
 ┌─ TRANSMISSION STATUS ─────────────────────────────┐
-│ GITHUB ........... ONLINE      REPOS .............  107 │
-│ CONTRIBUTIONS ..... 1510    FOLLOWERS ..........    2 │
-│ UPLINK AGE ........  135 DAYS │
-│ SIGNAL HASH ....... BEAF97   SIGNAL ......... ###########=....  81%  PHASE 07 │
+│ GITHUB ........... ONLINE      REPOS .............  109 │
+│ CONTRIBUTIONS ..... 1536    FOLLOWERS ..........    4 │
+│ UPLINK AGE ........  136 DAYS │
+│ SIGNAL HASH ....... DC5597   SIGNAL ......... ##########=.....  71%  PHASE 07 │
 └──────────────────────────────────────────────────────┘
 
 // SIGNAL ACTIVITY -- REAL-TIME WEEK STRIP (LIVE DATA)
    00                            10                            20                            30                            40                            50    52
-   ................................==#-###--##==###-=##-
+   ................................==#-###--##==###-=###
    LOW ───────────────────────────────────────────── HIGH
 
 // SYSTEM METRICS -- SNAPSHOT (AUDITABLE)
-CONTRIBUTIONS ...... 1510
-REPOSITORIES ....... 107
-FOLLOWERS .......... 2
-COLLECTED STARS .... 52
-BROADCASTING FOR ... 135 DAYS (SINCE 2026-07-31 UTC)
+CONTRIBUTIONS ...... 1536
+REPOSITORIES ....... 109
+FOLLOWERS .......... 4
+COLLECTED STARS .... 60
+BROADCASTING FOR ... 136 DAYS (SINCE 2026-07-31 UTC)
 
 // RECENT CATCHES -- LAST 3 PUSHES
-  Black-Vault-s                PUSHED 2026-12-13
-  Nortaq-PlayNexus             PUSHED 2026-12-13
-  uap-ufo-archive              PUSHED 2026-12-13
+  tesla-fbi-foipa              PUSHED 2026-12-14
+  uap-ufo-archive              PUSHED 2026-12-14
+  roswell-incident-investigation PUSHED 2026-12-14
 
 // BROADCAST SCHEDULE -- REAL WORKFLOW CRONS
   SNAKE TRANSMITTER [daily] -> .github/workflows/snake.yml
@@ -413,14 +413,16 @@ COFFEE ........ REQUIRED
 ```
 
 <details>
-  <summary><code>CASES:// RAW ARCHIVE INDEX -- 107 FILES</code></summary>
+  <summary><code>CASES:// RAW ARCHIVE INDEX -- 109 FILES</code></summary>
 
 ```text
-  Black-Vault-s                    -            *0
+  tesla-fbi-foipa                  HTML         *0
+  uap-ufo-archive                  CSS          *2
+  roswell-incident-investigation   -            *1
   Nortaq-PlayNexus                 TypeScript   *1
-  uap-ufo-archive                  CSS          *0
+  ellen-file-source-index          -            *0
   SecureVault                      C#           *1
-  nexus-agent-x                    Python       *0
+  nexus-agent-x                    Python       *2
   PlayNexus-Foundry                TypeScript   *0
   BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP Python       *1
   EPSTEIN-FILES-ARCHIVE            -            *0
@@ -435,18 +437,18 @@ COFFEE ........ REQUIRED
   LoopBridge                       Python       *1
   Royal-Commision                  JavaScript   *1
   resourcegather-vigil             Go           *1
-  NASA-Anomaly-Scanner             Python       *1
+  NASA-Anomaly-Scanner             Python       *2
   jfujhgv                          -            *1
   ark-arena-architect              TypeScript   *1
   ark-mechanics-research-system    TypeScript   *1
   omeil                            TypeScript   *1
   omeil-counterfactual-research-workbench TypeScript   *1
-  resourcegather                   Python       *1
+  resourcegather                   Python       *2
   TerrorFibercraft-Admin           Python       *1
   playnexus-sovereign-meta-agent   Python       *0
   ArkNexusX                        Rust         *1
   archon                           Python       *0
-  military-anomaly-scanner         Python       *0
+  military-anomaly-scanner         Python       *1
   synthesis-dj                     JavaScript   *1
   COSMOS-TEST-SUITE                Python       *1
   EXP-0007                         Python       *1
@@ -514,12 +516,10 @@ COFFEE ........ REQUIRED
   Brainarr                         C#           *0
   recovar                          Python       *1
   web-widgets                      TypeScript   *0
-  meteofrance-api                  -            *0
-  fusil                            Python       *0
 ```
 </details>
 
-<sup>LAST REBROADCAST 20261213 UTC . data source: GRAPHQL . hash salt public in docs/how-to-verify.md</sup>
+<sup>LAST REBROADCAST 20261214 UTC . data source: GRAPHQL . hash salt public in docs/how-to-verify.md</sup>
 
 <!-- REBROADCAST:END -->
 
@@ -556,7 +556,7 @@ PHANTOMTAPE TECHNOLOGY GENOME
 
 Python         ████████████████████  51
 TypeScript     ████░░░░░░░░░░░░░░░░  11
-HTML           ███░░░░░░░░░░░░░░░░░  8
+HTML           ███░░░░░░░░░░░░░░░░░  9
 JavaScript     ███░░░░░░░░░░░░░░░░░  8
 C#             █░░░░░░░░░░░░░░░░░░░  4
 Go             █░░░░░░░░░░░░░░░░░░░  3
@@ -566,14 +566,62 @@ Shell          ░░░░░░░░░░░░░░░░░░░░  2
 DOMAIN GENOME
 
 AI             ████████████████████  39
+DATA           ███████░░░░░░░░░░░░░  14
 AUDIO          ██████░░░░░░░░░░░░░░  12
-DATA           ██████░░░░░░░░░░░░░░  12
 LANG           █████░░░░░░░░░░░░░░░  11
 GAMING         █████░░░░░░░░░░░░░░░  11
-SYSTEMS        ████░░░░░░░░░░░░░░░░  9
+SYSTEMS        ████░░░░░░░░░░░░░░░░  8
+OTHER          ███░░░░░░░░░░░░░░░░░  6
 EARTH          ███░░░░░░░░░░░░░░░░░  6
-OTHER          ██░░░░░░░░░░░░░░░░░░  5
 WEB            █░░░░░░░░░░░░░░░░░░░  2
+```
+
+```
+╭──────────────────────────────────────────╮
+│ ◉ UAP-UFO-ARCHIVE                       │
+│                                          │
+│ no description                          │
+│                                          │
+│ DATA                                    │
+│                                          │
+│ STARS  2     FORKS  0     ISSUES 0   │
+│ STATUS ██████████ 100%     │
+│ MATURITY █████░░░░░            │
+│                                          │
+│ [https://github.com/Nortaq-PlayNexus/uap-ufo-archive]                        │
+╰──────────────────────────────────────────╯
+```
+
+```
+╭──────────────────────────────────────────╮
+│ ◉ NEXUS-AGENT-X                         │
+│                                          │
+│ Local Autonomous AI Operating System — Ollama is the│
+│                                          │
+│ AGENT-OS · AI · AI-AGENTS · AUTONOMOUS  │
+│                                          │
+│ STARS  2     FORKS  1     ISSUES 1   │
+│ STATUS ████████░░  82%     │
+│ MATURITY █████░░░░░            │
+│                                          │
+│ [https://github.com/Nortaq-PlayNexus/nexus-agent-x]                        │
+╰──────────────────────────────────────────╯
+```
+
+```
+╭──────────────────────────────────────────╮
+│ ◉ ROSWELL-INCIDENT-INVESTIGATION        │
+│                                          │
+│ Evidence-driven historical investigation index for t│
+│                                          │
+│ DATA                                    │
+│                                          │
+│ STARS  1     FORKS  0     ISSUES 0   │
+│ STATUS ██████████ 100%     │
+│ MATURITY ███░░░░░░░            │
+│                                          │
+│ [https://github.com/Nortaq-PlayNexus/roswell-incident-investigation]                        │
+╰──────────────────────────────────────────╯
 ```
 
 ```
@@ -601,7 +649,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AES-GCM · ARGON2 · CSHARP · ENCRYPTION  │
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 11  │
-│ STATUS ████████░░  85%     │
+│ STATUS ████████░░  82%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/SecureVault]                        │
@@ -617,90 +665,42 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AI                                      │
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 0   │
-│ STATUS ███████░░░  79%     │
+│ STATUS ███████░░░  76%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP]                        │
 ╰──────────────────────────────────────────╯
 ```
 
-```
-╭──────────────────────────────────────────╮
-│ ◉ BLACK-VAULT-S                         │
-│                                          │
-│ khgc                                    │
-│                                          │
-│ SYSTEMS                                 │
-│                                          │
-│ STARS  0     FORKS  0     ISSUES 0   │
-│ STATUS ██████████ 100%     │
-│ MATURITY ██░░░░░░░░            │
-│                                          │
-│ [https://github.com/Nortaq-PlayNexus/Black-Vault-s]                        │
-╰──────────────────────────────────────────╯
-```
-
-```
-╭──────────────────────────────────────────╮
-│ ◉ UAP-UFO-ARCHIVE                       │
-│                                          │
-│ no description                          │
-│                                          │
-│ DATA                                    │
-│                                          │
-│ STARS  0     FORKS  0     ISSUES 0   │
-│ STATUS ██████████ 100%     │
-│ MATURITY ██░░░░░░░░            │
-│                                          │
-│ [https://github.com/Nortaq-PlayNexus/uap-ufo-archive]                        │
-╰──────────────────────────────────────────╯
-```
-
-```
-╭──────────────────────────────────────────╮
-│ ◉ RUST-OUTPOST-DJ-9D                    │
-│                                          │
-│ Rust Outpost DJ 9D Ultimate - PhantomTape Windows br│
-│                                          │
-│ AUDIO · BROADCAST · DESKTOP-APP · DJ    │
-│                                          │
-│ STARS  1     FORKS  0     ISSUES 0   │
-│ STATUS ███████░░░  70%     │
-│ MATURITY ███░░░░░░░            │
-│                                          │
-│ [https://github.com/Nortaq-PlayNexus/rust-outpost-dj-9d]                        │
-╰──────────────────────────────────────────╯
-```
-
 ```text
 PHANTOMTAPE // NIGHTLY INTELLIGENCE REPORT
-20261213
+20261214
 
-NEW REPOSITORIES ........ 107
-CONTRIBUTIONS (YR) ...... 1510
-REPOSITORIES ............ 107
+NEW REPOSITORIES ........ 109
+CONTRIBUTIONS (YR) ...... 1536
+REPOSITORIES ............ 109
 LANGUAGES ............... 11
-TOTAL STARS ............. 53
+TOTAL STARS ............. 61
 
 MOST ACTIVE (7 DAYS):
-  01 Black-Vault-s                  0d ago
-  02 Nortaq-PlayNexus               0d ago
-  03 uap-ufo-archive                0d ago
-  04 SecureVault                    5d ago
-  05 nexus-agent-x                  5d ago
+  01 tesla-fbi-foipa                0d ago
+  02 uap-ufo-archive                0d ago
+  03 roswell-incident-investigation 0d ago
+  04 Nortaq-PlayNexus               0d ago
+  05 ellen-file-source-index        3d ago
 
 SIGNAL WEATHER:
   ACTIVITY       ████████████  100%
   CHAOS INDEX    ████████████  100%
 
 ANOMALIES:
-  [!] ark-arena-architect -- no activity for 33 days
-  [!] ark-mechanics-research-system -- no activity for 33 days
-  [!] omeil -- no activity for 33 days
+  [!] ark-arena-architect -- no activity for 34 days
+  [!] ark-mechanics-research-system -- no activity for 34 days
+  [!] omeil -- no activity for 34 days
 
 FORECAST:
   HIGH development activity
-  12 repositories active in last 14 days
+  13 repositories active in last 14 days
 
 ```
 
@@ -716,7 +716,7 @@ FORECAST:
 ║ BUILD ...............● PASS    ║
 ║ DOCUMENTATION .......● PASS    ║
 ║                                ║
-║ LAST AUDIT          20261213  ║
+║ LAST AUDIT          20261214  ║
 ╚════════════════════════════════╝
 ```
 
@@ -724,8 +724,8 @@ FORECAST:
 │ CURRENT OBSESSION              │
 ├────────────────────────────────┤
 │
-│  TypeScript                    │
 │  HTML                          │
+│  TypeScript                    │
 │  Python                        │
 │  CSS                           │
 │  C#                            │
@@ -746,10 +746,10 @@ FORECAST:
 ```text
 WHILE YOU WERE AWAY...
 
-  +3 repositories modified
-  +1510 contributions (rolling year)
-  +107 new experiments this year
-  +107 total transmissions
+  +5 repositories modified
+  +1536 contributions (rolling year)
+  +109 new experiments this year
+  +109 total transmissions
 
   The machine did not sleep.
 ```
@@ -757,21 +757,21 @@ WHILE YOU WERE AWAY...
 ```text
 PROJECT LIFECYCLE
 
-  PROTOTYPE (45)
+  PROTOTYPE (46)
+    ├─ retro-source-vault
     ├─ threshold
     ├─ derceto-1992
     ├─ ark-omnisuite
     ├─ RelayStudio
-    ├─ LoopBridge
-    └─ ... +40 more
+    └─ ... +41 more
 
-  ACTIVE (12)
-    ├─ Black-Vault-s
-    ├─ Nortaq-PlayNexus
+  ACTIVE (13)
+    ├─ tesla-fbi-foipa
     ├─ uap-ufo-archive
-    ├─ SecureVault
-    ├─ nexus-agent-x
-    └─ ... +7 more
+    ├─ roswell-incident-investigation
+    ├─ Nortaq-PlayNexus
+    ├─ ellen-file-source-index
+    └─ ... +8 more
 
   MAINTENANCE (49)
     ├─ nasa-investigation

@@ -2,8 +2,8 @@
 │ CURRENT OBSESSION              │
 ├────────────────────────────────┤
 │
-│  TypeScript                    │
 │  HTML                          │
+│  TypeScript                    │
 │  Python                        │
 │  CSS                           │
 │  C#                            │
