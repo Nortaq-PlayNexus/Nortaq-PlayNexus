@@ -1,21 +1,5 @@
 ```
 ╭──────────────────────────────────────────╮
-│ ◉ ROSWELL-INCIDENT-INVESTIGATION        │
-│                                          │
-│ Evidence-driven historical investigation index for t│
-│                                          │
-│ DATA                                    │
-│                                          │
-│ STARS  2     FORKS  0     ISSUES 0   │
-│ STATUS ██████████ 100%     │
-│ MATURITY █████░░░░░            │
-│                                          │
-│ [https://github.com/Nortaq-PlayNexus/roswell-incident-investigation]                        │
-╰──────────────────────────────────────────╯
-```
-
-```
-╭──────────────────────────────────────────╮
 │ ◉ UAP-UFO-ARCHIVE                       │
 │                                          │
 │ no description                          │
@@ -32,6 +16,22 @@
 
 ```
 ╭──────────────────────────────────────────╮
+│ ◉ ROSWELL-INCIDENT-INVESTIGATION        │
+│                                          │
+│ Evidence-driven historical investigation index for t│
+│                                          │
+│ DATA                                    │
+│                                          │
+│ STARS  2     FORKS  0     ISSUES 0   │
+│ STATUS █████████░  97%     │
+│ MATURITY █████░░░░░            │
+│                                          │
+│ [https://github.com/Nortaq-PlayNexus/roswell-incident-investigation]                        │
+╰──────────────────────────────────────────╯
+```
+
+```
+╭──────────────────────────────────────────╮
 │ ◉ NEXUS-AGENT-X                         │
 │                                          │
 │ Local Autonomous AI Operating System — Ollama is the│
@@ -39,7 +39,7 @@
 │ AGENT-OS · AI · AI-AGENTS · AUTONOMOUS  │
 │                                          │
 │ STARS  2     FORKS  1     ISSUES 1   │
-│ STATUS ███████░░░  76%     │
+│ STATUS ███████░░░  73%     │
 │ MATURITY █████░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/nexus-agent-x]                        │
@@ -71,7 +71,7 @@
 │ AES-GCM · ARGON2 · CSHARP · ENCRYPTION  │
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 11  │
-│ STATUS ███████░░░  76%     │
+│ STATUS ███████░░░  73%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/SecureVault]                        │
@@ -80,16 +80,16 @@
 
 ```
 ╭──────────────────────────────────────────╮
-│ ◉ BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-MIDNIGHT-CLIMAX-QKHILLTOP│
+│ ◉ TESLA-FBI-FOIPA                       │
 │                                          │
-│ I've dedicated time to tracking down, gathering and │
+│ Provenance-first repository for the verified three-p│
 │                                          │
-│ AI                                      │
+│ OTHER                                   │
 │                                          │
-│ STARS  1     FORKS  0     ISSUES 0   │
-│ STATUS ███████░░░  70%     │
-│ MATURITY ███░░░░░░░            │
+│ STARS  0     FORKS  0     ISSUES 0   │
+│ STATUS █████████░  94%     │
+│ MATURITY ██░░░░░░░░            │
 │                                          │
-│ [https://github.com/Nortaq-PlayNexus/BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP]                        │
+│ [https://github.com/Nortaq-PlayNexus/tesla-fbi-foipa]                        │
 ╰──────────────────────────────────────────╯
 ```

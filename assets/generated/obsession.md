@@ -2,13 +2,13 @@
 │ CURRENT OBSESSION              │
 ├────────────────────────────────┤
 │
-│  TypeScript                    │
 │  HTML                          │
+│  TypeScript                    │
 │  Python                        │
 │  CSS                           │
 │  C#                            │
-│  #typescript                   │
 │  #audio                        │
+│  #typescript                   │
 │  #offline-first                │
 │
 │ STATUS: OBSESSED               │
