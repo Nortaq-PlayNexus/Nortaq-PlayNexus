@@ -7,9 +7,9 @@
 │  Python                        │
 │  CSS                           │
 │  C#                            │
-│  #audio                        │
 │  #typescript                   │
 │  #offline-first                │
+│  #audio                        │
 │
 │ STATUS: OBSESSED               │
 ╰────────────────────────────────╯

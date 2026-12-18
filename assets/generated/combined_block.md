@@ -6,7 +6,7 @@
 ╠══════════════════════════════════════╣
 ║                                      ║
 ║  ACTIVITY       ████████████  100%    ║
-║  MOMENTUM       ████████░░░░   72%    ║
+║  MOMENTUM       ██████████░░   84%    ║
 ║  BUILD PRESSURE ████████████  100%    ║
 ║  CHAOS INDEX    ████████████  100%    ║
 ║                                      ║
@@ -23,7 +23,7 @@ PHANTOMTAPE TECHNOLOGY GENOME
 
 Python         ████████████████████  51
 TypeScript     ████░░░░░░░░░░░░░░░░  11
-HTML           ███░░░░░░░░░░░░░░░░░  10
+HTML           ████░░░░░░░░░░░░░░░░  11
 JavaScript     ███░░░░░░░░░░░░░░░░░  8
 C#             █░░░░░░░░░░░░░░░░░░░  4
 Go             █░░░░░░░░░░░░░░░░░░░  3
@@ -37,8 +37,8 @@ DATA           ███████░░░░░░░░░░░░░  14
 AUDIO          ██████░░░░░░░░░░░░░░  12
 LANG           █████░░░░░░░░░░░░░░░  11
 GAMING         █████░░░░░░░░░░░░░░░  11
+OTHER          ████░░░░░░░░░░░░░░░░  8
 SYSTEMS        ████░░░░░░░░░░░░░░░░  8
-OTHER          ███░░░░░░░░░░░░░░░░░  7
 EARTH          ███░░░░░░░░░░░░░░░░░  6
 WEB            █░░░░░░░░░░░░░░░░░░░  2
 ```
@@ -52,7 +52,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ DATA                                    │
 │                                          │
 │ STARS  2     FORKS  0     ISSUES 0   │
-│ STATUS █████████░  97%     │
+│ STATUS █████████░  94%     │
 │ MATURITY █████░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/uap-ufo-archive]                        │
@@ -68,7 +68,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ DATA                                    │
 │                                          │
 │ STARS  2     FORKS  0     ISSUES 0   │
-│ STATUS █████████░  97%     │
+│ STATUS █████████░  94%     │
 │ MATURITY █████░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/roswell-incident-investigation]                        │
@@ -84,7 +84,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AGENT-OS · AI · AI-AGENTS · AUTONOMOUS  │
 │                                          │
 │ STARS  2     FORKS  1     ISSUES 1   │
-│ STATUS ███████░░░  73%     │
+│ STATUS ███████░░░  70%     │
 │ MATURITY █████░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/nexus-agent-x]                        │
@@ -116,7 +116,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AES-GCM · ARGON2 · CSHARP · ENCRYPTION  │
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 11  │
-│ STATUS ███████░░░  73%     │
+│ STATUS ███████░░░  70%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/SecureVault]                        │
@@ -125,45 +125,45 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 
 ```
 ╭──────────────────────────────────────────╮
-│ ◉ TESLA-FBI-FOIPA                       │
+│ ◉ INVESTIGATION-MASTER-ARCHIVE-V2       │
 │                                          │
-│ Provenance-first repository for the verified three-p│
+│ Evidence-centred investigation archive reorganisatio│
 │                                          │
 │ OTHER                                   │
 │                                          │
-│ STARS  0     FORKS  0     ISSUES 0   │
+│ STARS  0     FORKS  0     ISSUES 2   │
 │ STATUS █████████░  94%     │
 │ MATURITY ██░░░░░░░░            │
 │                                          │
-│ [https://github.com/Nortaq-PlayNexus/tesla-fbi-foipa]                        │
+│ [https://github.com/Nortaq-PlayNexus/investigation-master-archive-v2]                        │
 ╰──────────────────────────────────────────╯
 ```
 
 ```text
 PHANTOMTAPE // NIGHTLY INTELLIGENCE REPORT
-20261217
+20261218
 
-NEW REPOSITORIES ........ 110
+NEW REPOSITORIES ........ 111
 CONTRIBUTIONS (YR) ...... 1545
-REPOSITORIES ............ 110
+REPOSITORIES ............ 111
 LANGUAGES ............... 11
 TOTAL STARS ............. 62
 
 MOST ACTIVE (7 DAYS):
   01 Nortaq-PlayNexus               0d ago
-  02 uap-ufo-archive                0d ago
-  03 roswell-incident-investigation 1d ago
-  04 tesla-fbi-foipa                1d ago
-  05 Index-1-file-only              1d ago
+  02 uap-ufo-archive                1d ago
+  03 investigation-master-archive-v2 2d ago
+  04 roswell-incident-investigation 2d ago
+  05 tesla-fbi-foipa                2d ago
 
 SIGNAL WEATHER:
   ACTIVITY       ████████████  100%
   CHAOS INDEX    ████████████  100%
 
 ANOMALIES:
-  [!] ark-arena-architect -- no activity for 36 days
-  [!] ark-mechanics-research-system -- no activity for 37 days
-  [!] omeil -- no activity for 37 days
+  [!] ark-arena-architect -- no activity for 37 days
+  [!] ark-mechanics-research-system -- no activity for 38 days
+  [!] omeil -- no activity for 38 days
 
 FORECAST:
   HIGH development activity
@@ -183,7 +183,7 @@ FORECAST:
 ║ BUILD ...............● PASS    ║
 ║ DOCUMENTATION .......● PASS    ║
 ║                                ║
-║ LAST AUDIT          20261217  ║
+║ LAST AUDIT          20261218  ║
 ╚════════════════════════════════╝
 ```
 
@@ -196,9 +196,9 @@ FORECAST:
 │  Python                        │
 │  CSS                           │
 │  C#                            │
-│  #audio                        │
 │  #typescript                   │
 │  #offline-first                │
+│  #audio                        │
 │
 │ STATUS: OBSESSED               │
 ╰────────────────────────────────╯
@@ -213,10 +213,10 @@ FORECAST:
 ```text
 WHILE YOU WERE AWAY...
 
-  +5 repositories modified
+  +6 repositories modified
   +1545 contributions (rolling year)
-  +110 new experiments this year
-  +110 total transmissions
+  +111 new experiments this year
+  +111 total transmissions
 
   The machine did not sleep.
 ```
@@ -224,20 +224,20 @@ WHILE YOU WERE AWAY...
 ```text
 PROJECT LIFECYCLE
 
-  PROTOTYPE (47)
+  PROTOTYPE (48)
+    ├─ rust-outpost-dj-9d
     ├─ osmp
     ├─ peffer-public-records
     ├─ retro-source-vault
     ├─ threshold
-    ├─ derceto-1992
-    └─ ... +42 more
+    └─ ... +43 more
 
   ACTIVE (12)
     ├─ Nortaq-PlayNexus
     ├─ uap-ufo-archive
+    ├─ investigation-master-archive-v2
     ├─ roswell-incident-investigation
     ├─ tesla-fbi-foipa
-    ├─ Index-1-file-only
     └─ ... +7 more
 
   MAINTENANCE (50)

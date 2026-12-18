@@ -1,20 +1,20 @@
 ```text
 PROJECT LIFECYCLE
 
-  PROTOTYPE (47)
+  PROTOTYPE (48)
+    ├─ rust-outpost-dj-9d
     ├─ osmp
     ├─ peffer-public-records
     ├─ retro-source-vault
     ├─ threshold
-    ├─ derceto-1992
-    └─ ... +42 more
+    └─ ... +43 more
 
   ACTIVE (12)
     ├─ Nortaq-PlayNexus
     ├─ uap-ufo-archive
+    ├─ investigation-master-archive-v2
     ├─ roswell-incident-investigation
     ├─ tesla-fbi-foipa
-    ├─ Index-1-file-only
     └─ ... +7 more
 
   MAINTENANCE (50)
