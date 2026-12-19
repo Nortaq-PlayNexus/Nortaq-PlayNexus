@@ -7,7 +7,7 @@
 │ DATA                                    │
 │                                          │
 │ STARS  2     FORKS  0     ISSUES 0   │
-│ STATUS █████████░  94%     │
+│ STATUS █████████░  91%     │
 │ MATURITY █████░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/uap-ufo-archive]                        │
@@ -23,7 +23,7 @@
 │ DATA                                    │
 │                                          │
 │ STARS  2     FORKS  0     ISSUES 0   │
-│ STATUS █████████░  94%     │
+│ STATUS █████████░  91%     │
 │ MATURITY █████░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/roswell-incident-investigation]                        │
@@ -32,17 +32,17 @@
 
 ```
 ╭──────────────────────────────────────────╮
-│ ◉ NEXUS-AGENT-X                         │
+│ ◉ EPSTEIN-FILES-INVESTIGATION           │
 │                                          │
-│ Local Autonomous AI Operating System — Ollama is the│
+│ no description                          │
 │                                          │
-│ AGENT-OS · AI · AI-AGENTS · AUTONOMOUS  │
+│ OTHER                                   │
 │                                          │
-│ STARS  2     FORKS  1     ISSUES 1   │
-│ STATUS ███████░░░  70%     │
-│ MATURITY █████░░░░░            │
+│ STARS  1     FORKS  0     ISSUES 2   │
+│ STATUS ██████████ 100%     │
+│ MATURITY ███░░░░░░░            │
 │                                          │
-│ [https://github.com/Nortaq-PlayNexus/nexus-agent-x]                        │
+│ [https://github.com/Nortaq-PlayNexus/Epstein-Files-Investigation]                        │
 ╰──────────────────────────────────────────╯
 ```
 
@@ -64,17 +64,17 @@
 
 ```
 ╭──────────────────────────────────────────╮
-│ ◉ SECUREVAULT                           │
+│ ◉ NEXUS-AGENT-X                         │
 │                                          │
-│ Local-first, hardware-backed password manager for Wi│
+│ Local Autonomous AI Operating System — Ollama is the│
 │                                          │
-│ AES-GCM · ARGON2 · CSHARP · ENCRYPTION  │
+│ AGENT-OS · AI · AI-AGENTS · AUTONOMOUS  │
 │                                          │
-│ STARS  1     FORKS  0     ISSUES 11  │
-│ STATUS ███████░░░  70%     │
-│ MATURITY ███░░░░░░░            │
+│ STARS  2     FORKS  1     ISSUES 1   │
+│ STATUS ██████░░░░  67%     │
+│ MATURITY █████░░░░░            │
 │                                          │
-│ [https://github.com/Nortaq-PlayNexus/SecureVault]                        │
+│ [https://github.com/Nortaq-PlayNexus/nexus-agent-x]                        │
 ╰──────────────────────────────────────────╯
 ```
 
@@ -87,7 +87,7 @@
 │ OTHER                                   │
 │                                          │
 │ STARS  0     FORKS  0     ISSUES 2   │
-│ STATUS █████████░  94%     │
+│ STATUS ██████████ 100%     │
 │ MATURITY ██░░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/investigation-master-archive-v2]                        │

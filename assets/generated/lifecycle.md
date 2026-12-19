@@ -9,13 +9,13 @@ PROJECT LIFECYCLE
     ├─ threshold
     └─ ... +43 more
 
-  ACTIVE (12)
+  ACTIVE (13)
+    ├─ Epstein-Files-Investigation
     ├─ Nortaq-PlayNexus
-    ├─ uap-ufo-archive
     ├─ investigation-master-archive-v2
+    ├─ uap-ufo-archive
     ├─ roswell-incident-investigation
-    ├─ tesla-fbi-foipa
-    └─ ... +7 more
+    └─ ... +8 more
 
   MAINTENANCE (50)
     ├─ opencode-on-render-mvaxb9pd
