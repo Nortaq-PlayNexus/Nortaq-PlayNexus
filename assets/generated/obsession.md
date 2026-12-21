@@ -2,11 +2,11 @@
 │ CURRENT OBSESSION              │
 ├────────────────────────────────┤
 │
-│  HTML                          │
 │  TypeScript                    │
-│  Python                        │
+│  HTML                          │
 │  CSS                           │
 │  C#                            │
+│  Python                        │
 │  #typescript                   │
 │  #offline-first                │
 │  #audio                        │

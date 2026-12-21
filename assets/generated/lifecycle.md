@@ -1,29 +1,29 @@
 ```text
 PROJECT LIFECYCLE
 
-  PROTOTYPE (48)
+  PROTOTYPE (49)
+    ├─ BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP
+    ├─ EPSTEIN-FILES-ARCHIVE
     ├─ rust-outpost-dj-9d
     ├─ osmp
     ├─ peffer-public-records
-    ├─ retro-source-vault
-    ├─ threshold
-    └─ ... +43 more
+    └─ ... +44 more
 
-  ACTIVE (13)
+  ACTIVE (11)
+    ├─ jhfjhgv
     ├─ Epstein-Files-Investigation
     ├─ Nortaq-PlayNexus
-    ├─ investigation-master-archive-v2
     ├─ uap-ufo-archive
     ├─ roswell-incident-investigation
-    └─ ... +8 more
+    └─ ... +6 more
 
-  MAINTENANCE (50)
+  MAINTENANCE (51)
+    ├─ Personanal
     ├─ opencode-on-render-mvaxb9pd
     ├─ nasa-investigation
     ├─ FreeStack
     ├─ RustVoiceBooster
-    ├─ triangle-unity
-    └─ ... +45 more
+    └─ ... +46 more
 
   ARCHIVED (1)
     ├─ ark-ini-manager
