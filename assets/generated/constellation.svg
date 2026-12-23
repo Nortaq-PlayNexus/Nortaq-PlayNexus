@@ -74,7 +74,7 @@
 <text x="52" y="553" fill="#E8E8E8" font-size="9">LoopBridge</text>
 <text x="660" y="553" fill="#8A8A8A" font-size="9">Python</text>
 <line x1="40" y1="556" x2="40" y2="578" stroke="#B8FF1E" stroke-width="1" opacity="0.4"/>
-<circle cx="40" cy="578" r="3" fill="#FFC430"/>
+<circle cx="40" cy="578" r="3" fill="#8A8A8A"/>
 <text x="52" y="581" fill="#E8E8E8" font-size="9">resourcegather-vigil</text>
 <text x="660" y="581" fill="#8A8A8A" font-size="9">Go</text>
 <line x1="40" y1="584" x2="40" y2="606" stroke="#B8FF1E" stroke-width="1" opacity="0.4"/>
@@ -256,7 +256,7 @@
 <text x="52" y="1841" fill="#E8E8E8" font-size="9">EPSTEIN-FILES-ARCHIVE</text>
 <text x="660" y="1841" fill="#8A8A8A" font-size="9">?</text>
 <line x1="40" y1="1844" x2="40" y2="1866" stroke="#FFC430" stroke-width="1" opacity="0.4"/>
-<circle cx="40" cy="1866" r="3" fill="#FFC430"/>
+<circle cx="40" cy="1866" r="3" fill="#8A8A8A"/>
 <text x="52" y="1869" fill="#E8E8E8" font-size="9">NASA-Anomaly-Scanner</text>
 <text x="660" y="1869" fill="#8A8A8A" font-size="9">Python</text>
 <line x1="40" y1="1872" x2="40" y2="1894" stroke="#FFC430" stroke-width="1" opacity="0.4"/>
@@ -342,7 +342,7 @@
 <text x="52" y="2457" fill="#E8E8E8" font-size="9">peffer-public-records</text>
 <text x="660" y="2457" fill="#8A8A8A" font-size="9">HTML</text>
 <line x1="40" y1="2460" x2="40" y2="2482" stroke="#9B59B6" stroke-width="1" opacity="0.4"/>
-<circle cx="40" cy="2482" r="3" fill="#FFC430"/>
+<circle cx="40" cy="2482" r="3" fill="#8A8A8A"/>
 <text x="52" y="2485" fill="#E8E8E8" font-size="9">Royal-Commision</text>
 <text x="660" y="2485" fill="#8A8A8A" font-size="9">JavaScript</text>
 <line x1="40" y1="2488" x2="40" y2="2510" stroke="#9B59B6" stroke-width="1" opacity="0.4"/>
@@ -451,11 +451,11 @@
 <text x="52" y="3241" fill="#E8E8E8" font-size="9">Epstein-Files-Investigation</text>
 <text x="660" y="3241" fill="#8A8A8A" font-size="9">?</text>
 <line x1="40" y1="3244" x2="40" y2="3266" stroke="#8A8A8A" stroke-width="1" opacity="0.4"/>
-<circle cx="40" cy="3266" r="3" fill="#B8FF1E"/>
+<circle cx="40" cy="3266" r="3" fill="#FFC430"/>
 <text x="52" y="3269" fill="#E8E8E8" font-size="9">tesla-fbi-foipa</text>
 <text x="660" y="3269" fill="#8A8A8A" font-size="9">HTML</text>
 <line x1="40" y1="3272" x2="40" y2="3294" stroke="#8A8A8A" stroke-width="1" opacity="0.4"/>
-<circle cx="40" cy="3294" r="3" fill="#B8FF1E"/>
+<circle cx="40" cy="3294" r="3" fill="#FFC430"/>
 <text x="52" y="3297" fill="#E8E8E8" font-size="9">Index-1-file-only</text>
 <text x="660" y="3297" fill="#8A8A8A" font-size="9">?</text>
 <line x1="40" y1="3300" x2="40" y2="3322" stroke="#8A8A8A" stroke-width="1" opacity="0.4"/>
