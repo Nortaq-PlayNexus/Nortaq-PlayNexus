@@ -15,7 +15,7 @@
 <text x="52" y="133" fill="#E8E8E8" font-size="9">rust-outpost-dj-9d</text>
 <text x="660" y="133" fill="#8A8A8A" font-size="9">HTML</text>
 <line x1="40" y1="136" x2="40" y2="158" stroke="#FF3B3B" stroke-width="1" opacity="0.4"/>
-<circle cx="40" cy="158" r="3" fill="#FFC430"/>
+<circle cx="40" cy="158" r="3" fill="#8A8A8A"/>
 <text x="52" y="161" fill="#E8E8E8" font-size="9">threshold</text>
 <text x="660" y="161" fill="#8A8A8A" font-size="9">JavaScript</text>
 <line x1="40" y1="164" x2="40" y2="186" stroke="#FF3B3B" stroke-width="1" opacity="0.4"/>
@@ -66,11 +66,11 @@
 <text x="52" y="497" fill="#E8E8E8" font-size="9">BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP</text>
 <text x="660" y="497" fill="#8A8A8A" font-size="9">Python</text>
 <line x1="40" y1="500" x2="40" y2="522" stroke="#B8FF1E" stroke-width="1" opacity="0.4"/>
-<circle cx="40" cy="522" r="3" fill="#FFC430"/>
+<circle cx="40" cy="522" r="3" fill="#8A8A8A"/>
 <text x="52" y="525" fill="#E8E8E8" font-size="9">RelayStudio</text>
 <text x="660" y="525" fill="#8A8A8A" font-size="9">JavaScript</text>
 <line x1="40" y1="528" x2="40" y2="550" stroke="#B8FF1E" stroke-width="1" opacity="0.4"/>
-<circle cx="40" cy="550" r="3" fill="#FFC430"/>
+<circle cx="40" cy="550" r="3" fill="#8A8A8A"/>
 <text x="52" y="553" fill="#E8E8E8" font-size="9">LoopBridge</text>
 <text x="660" y="553" fill="#8A8A8A" font-size="9">Python</text>
 <line x1="40" y1="556" x2="40" y2="578" stroke="#B8FF1E" stroke-width="1" opacity="0.4"/>
@@ -279,11 +279,11 @@
 <circle cx="40" cy="2006" r="5" fill="#FF4D00"/>
 <text x="52" y="2010" fill="#FF4D00" font-size="11" font-weight="bold">x GAMING (11)</text>
 <line x1="40" y1="2012" x2="40" y2="2034" stroke="#FF4D00" stroke-width="1" opacity="0.4"/>
-<circle cx="40" cy="2034" r="3" fill="#FFC430"/>
+<circle cx="40" cy="2034" r="3" fill="#8A8A8A"/>
 <text x="52" y="2037" fill="#E8E8E8" font-size="9">derceto-1992</text>
 <text x="660" y="2037" fill="#8A8A8A" font-size="9">HTML</text>
 <line x1="40" y1="2040" x2="40" y2="2062" stroke="#FF4D00" stroke-width="1" opacity="0.4"/>
-<circle cx="40" cy="2062" r="3" fill="#FFC430"/>
+<circle cx="40" cy="2062" r="3" fill="#8A8A8A"/>
 <text x="52" y="2065" fill="#E8E8E8" font-size="9">ark-omnisuite</text>
 <text x="660" y="2065" fill="#8A8A8A" font-size="9">Python</text>
 <line x1="40" y1="2068" x2="40" y2="2090" stroke="#FF4D00" stroke-width="1" opacity="0.4"/>
@@ -326,11 +326,11 @@
 <circle cx="40" cy="2342" r="5" fill="#9B59B6"/>
 <text x="52" y="2346" fill="#9B59B6" font-size="11" font-weight="bold">+ DATA (14)</text>
 <line x1="40" y1="2348" x2="40" y2="2370" stroke="#9B59B6" stroke-width="1" opacity="0.4"/>
-<circle cx="40" cy="2370" r="3" fill="#B8FF1E"/>
+<circle cx="40" cy="2370" r="3" fill="#FFC430"/>
 <text x="52" y="2373" fill="#E8E8E8" font-size="9">uap-ufo-archive</text>
 <text x="660" y="2373" fill="#8A8A8A" font-size="9">CSS</text>
 <line x1="40" y1="2376" x2="40" y2="2398" stroke="#9B59B6" stroke-width="1" opacity="0.4"/>
-<circle cx="40" cy="2398" r="3" fill="#B8FF1E"/>
+<circle cx="40" cy="2398" r="3" fill="#FFC430"/>
 <text x="52" y="2401" fill="#E8E8E8" font-size="9">roswell-incident-investigation</text>
 <text x="660" y="2401" fill="#8A8A8A" font-size="9">HTML</text>
 <line x1="40" y1="2404" x2="40" y2="2426" stroke="#9B59B6" stroke-width="1" opacity="0.4"/>
