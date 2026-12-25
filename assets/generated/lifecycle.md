@@ -9,13 +9,13 @@ PROJECT LIFECYCLE
     ├─ EPSTEIN-FILES-ARCHIVE
     └─ ... +45 more
 
-  ACTIVE (8)
+  ACTIVE (9)
+    ├─ BLACKHOLE-COSMOLOGY-LAB
+    ├─ Epstein-Files-Investigation
     ├─ Nortaq-PlayNexus
     ├─ jhfjhgv
-    ├─ Epstein-Files-Investigation
     ├─ uap-ufo-archive
-    ├─ roswell-incident-investigation
-    └─ ... +3 more
+    └─ ... +4 more
 
   MAINTENANCE (53)
     ├─ arena-workplace

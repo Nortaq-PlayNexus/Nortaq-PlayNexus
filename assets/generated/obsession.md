@@ -3,6 +3,7 @@
 ├────────────────────────────────┤
 │
 │  HTML                          │
+│  Python                        │
 │  TypeScript                    │
 │  CSS                           │
 │  #audio                        │

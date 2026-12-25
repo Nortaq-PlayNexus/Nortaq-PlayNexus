@@ -212,8 +212,8 @@ Full list of published Zenodo records (auto-synced from my account):
 
 | Record | Title | DOI |
 |---|---|---|
+| 25617486 | BLACKHOLE COSMOLOGY LAB research record: Holst/Barbero-Immirzi torsion elimination, principal-symbol bridge and bounce perturbation instability (v14.0.0 increment) | [10.5281/zenodo.25617486](https://doi.org/10.5281/zenodo.25617486) |
 | 25453433 | Human Genome Intelligence Engine (H-GIE) v0.9.0 | [10.5281/zenodo.25453433](https://doi.org/10.5281/zenodo.25453433) |
-| 25448271 | BLACKHOLE COSMOLOGY LAB research record: variational spin closure, constraints and principal-symbol audits (Phases 15-28) | [10.5281/zenodo.25448271](https://doi.org/10.5281/zenodo.25448271) |
 | 24438210 | RAMSEY Omega: An Auditable Computational Laboratory for Ramsey Theory | [10.5281/zenodo.24438210](https://doi.org/10.5281/zenodo.24438210) |
 | 24438192 | MICROBIOME OMEGA: A Reproducible Computational Laboratory for Microbiome Ecosystem Discovery | [10.5281/zenodo.24438192](https://doi.org/10.5281/zenodo.24438192) |
 | 24438174 | ONCOLOGY OMEGA: An Auditable Computational Research Laboratory for Cancer Evolution | [10.5281/zenodo.24438174](https://doi.org/10.5281/zenodo.24438174) |
@@ -243,7 +243,7 @@ Full list of published Zenodo records (auto-synced from my account):
 | 23132746 | ScientificDiscoveryLab investigation: Vortex density in random wave fields | [10.5281/zenodo.23132746](https://doi.org/10.5281/zenodo.23132746) |
 | 23132744 | ScientificDiscoveryLab investigation: Speckle contrast law | [10.5281/zenodo.23132744](https://doi.org/10.5281/zenodo.23132744) |
 
-<sup>ZENODO ARCHIVE · 30 RECORDS · SYNCED 2026-12-24 UTC · rebuilt by scripts/zenodo_sync.py · owner 1912072</sup>
+<sup>ZENODO ARCHIVE · 30 RECORDS · SYNCED 2026-12-25 UTC · rebuilt by scripts/zenodo_sync.py · owner 1912072</sup>
 
 Zenodo profile: https://zenodo.org/search?q=owners:1912072
 
@@ -375,10 +375,10 @@ The real-time 53-week signal strip, system metrics, the verifiable **SIGNAL HASH
 
 ```text
 ┌─ TRANSMISSION STATUS ─────────────────────────────┐
-│ GITHUB ........... ONLINE      REPOS .............  112 │
-│ CONTRIBUTIONS ..... 3001    FOLLOWERS ..........    4 │
-│ UPLINK AGE ........  146 DAYS │
-│ SIGNAL HASH ....... 95A6A5   SIGNAL ......... #########=......  65%  PHASE 05 │
+│ GITHUB ........... ONLINE      REPOS .............  113 │
+│ CONTRIBUTIONS ..... 3101    FOLLOWERS ..........    4 │
+│ UPLINK AGE ........  147 DAYS │
+│ SIGNAL HASH ....... 599D8F   SIGNAL ......... ##########=.....  79%  PHASE 07 │
 └──────────────────────────────────────────────────────┘
 
 // SIGNAL ACTIVITY -- REAL-TIME WEEK STRIP (LIVE DATA)
@@ -387,16 +387,16 @@ The real-time 53-week signal strip, system metrics, the verifiable **SIGNAL HASH
    LOW ───────────────────────────────────────────── HIGH
 
 // SYSTEM METRICS -- SNAPSHOT (AUDITABLE)
-CONTRIBUTIONS ...... 3001
-REPOSITORIES ....... 112
+CONTRIBUTIONS ...... 3101
+REPOSITORIES ....... 113
 FOLLOWERS .......... 4
 COLLECTED STARS .... 61
-BROADCASTING FOR ... 146 DAYS (SINCE 2026-07-31 UTC)
+BROADCASTING FOR ... 147 DAYS (SINCE 2026-07-31 UTC)
 
 // RECENT CATCHES -- LAST 3 PUSHES
-  Nortaq-PlayNexus             PUSHED 2026-12-24
-  jhfjhgv                      PUSHED 2026-12-21
-  Epstein-Files-Investigation  PUSHED 2026-12-21
+  BLACKHOLE-COSMOLOGY-LAB      PUSHED 2026-12-25
+  Epstein-Files-Investigation  PUSHED 2026-12-25
+  Nortaq-PlayNexus             PUSHED 2026-12-25
 
 // BROADCAST SCHEDULE -- REAL WORKFLOW CRONS
   SNAKE TRANSMITTER [daily] -> .github/workflows/snake.yml
@@ -414,12 +414,13 @@ COFFEE ........ REQUIRED
 ```
 
 <details>
-  <summary><code>CASES:// RAW ARCHIVE INDEX -- 112 FILES</code></summary>
+  <summary><code>CASES:// RAW ARCHIVE INDEX -- 113 FILES</code></summary>
 
 ```text
+  BLACKHOLE-COSMOLOGY-LAB          Python       *0
+  Epstein-Files-Investigation      -            *1
   Nortaq-PlayNexus                 TypeScript   *1
   jhfjhgv                          -            *0
-  Epstein-Files-Investigation      -            *1
   uap-ufo-archive                  CSS          *2
   roswell-incident-investigation   HTML         *2
   tesla-fbi-foipa                  HTML         *0
@@ -516,11 +517,10 @@ COFFEE ........ REQUIRED
   sqlalchemy-history               Python       *0
   register                         JavaScript   *0
   hexstrike-ai                     Python       *1
-  Scaffold                         PHP          *0
 ```
 </details>
 
-<sup>LAST REBROADCAST 20261224 UTC . data source: GRAPHQL . hash salt public in docs/how-to-verify.md</sup>
+<sup>LAST REBROADCAST 20261225 UTC . data source: GRAPHQL . hash salt public in docs/how-to-verify.md</sup>
 
 <!-- REBROADCAST:END -->
 
@@ -554,7 +554,7 @@ All generated nightly from real GitHub API data by `scripts/generate_assets.py`.
 ```
 PHANTOMTAPE TECHNOLOGY GENOME
 
-Python         ████████████████████  51
+Python         ████████████████████  52
 TypeScript     ████░░░░░░░░░░░░░░░░  11
 HTML           ███░░░░░░░░░░░░░░░░░  10
 JavaScript     ███░░░░░░░░░░░░░░░░░  8
@@ -566,7 +566,7 @@ Shell          ░░░░░░░░░░░░░░░░░░░░  2
 DOMAIN GENOME
 
 AI             ████████████████████  39
-DATA           ███████░░░░░░░░░░░░░  14
+DATA           ███████░░░░░░░░░░░░░  15
 AUDIO          ██████░░░░░░░░░░░░░░  12
 LANG           █████░░░░░░░░░░░░░░░  11
 GAMING         █████░░░░░░░░░░░░░░░  11
@@ -585,7 +585,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ DATA                                    │
 │                                          │
 │ STARS  2     FORKS  0     ISSUES 0   │
-│ STATUS ███████░░░  76%     │
+│ STATUS ███████░░░  73%     │
 │ MATURITY █████░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/uap-ufo-archive]                        │
@@ -601,10 +601,26 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ DATA                                    │
 │                                          │
 │ STARS  2     FORKS  0     ISSUES 0   │
-│ STATUS ███████░░░  76%     │
+│ STATUS ███████░░░  73%     │
 │ MATURITY █████░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/roswell-incident-investigation]                        │
+╰──────────────────────────────────────────╯
+```
+
+```
+╭──────────────────────────────────────────╮
+│ ◉ EPSTEIN-FILES-INVESTIGATION           │
+│                                          │
+│ no description                          │
+│                                          │
+│ OTHER                                   │
+│                                          │
+│ STARS  1     FORKS  0     ISSUES 0   │
+│ STATUS ██████████ 100%     │
+│ MATURITY ███░░░░░░░            │
+│                                          │
+│ [https://github.com/Nortaq-PlayNexus/Epstein-Files-Investigation]                        │
 ╰──────────────────────────────────────────╯
 ```
 
@@ -626,22 +642,6 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 
 ```
 ╭──────────────────────────────────────────╮
-│ ◉ EPSTEIN-FILES-INVESTIGATION           │
-│                                          │
-│ no description                          │
-│                                          │
-│ OTHER                                   │
-│                                          │
-│ STARS  1     FORKS  0     ISSUES 0   │
-│ STATUS █████████░  91%     │
-│ MATURITY ███░░░░░░░            │
-│                                          │
-│ [https://github.com/Nortaq-PlayNexus/Epstein-Files-Investigation]                        │
-╰──────────────────────────────────────────╯
-```
-
-```
-╭──────────────────────────────────────────╮
 │ ◉ NEXUS-AGENT-X                         │
 │                                          │
 │ Local Autonomous AI Operating System — Ollama is the│
@@ -649,7 +649,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AGENT-OS · AI · AI-AGENTS · AUTONOMOUS  │
 │                                          │
 │ STARS  2     FORKS  1     ISSUES 1   │
-│ STATUS █████░░░░░  52%     │
+│ STATUS ████░░░░░░  49%     │
 │ MATURITY █████░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/nexus-agent-x]                        │
@@ -658,48 +658,48 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 
 ```
 ╭──────────────────────────────────────────╮
-│ ◉ JHFJHGV                               │
+│ ◉ BLACKHOLE-COSMOLOGY-LAB               │
 │                                          │
-│ no description                          │
+│ BLACKHOLE COSMOLOGY LAB research record - v13.0.0 fu│
 │                                          │
-│ OTHER                                   │
+│ DATA                                    │
 │                                          │
 │ STARS  0     FORKS  0     ISSUES 0   │
-│ STATUS █████████░  91%     │
+│ STATUS ██████████ 100%     │
 │ MATURITY ██░░░░░░░░            │
 │                                          │
-│ [https://github.com/Nortaq-PlayNexus/jhfjhgv]                        │
+│ [https://github.com/Nortaq-PlayNexus/BLACKHOLE-COSMOLOGY-LAB]                        │
 ╰──────────────────────────────────────────╯
 ```
 
 ```text
 PHANTOMTAPE // NIGHTLY INTELLIGENCE REPORT
-20261224
+20261225
 
-NEW REPOSITORIES ........ 112
-CONTRIBUTIONS (YR) ...... 3001
-REPOSITORIES ............ 112
+NEW REPOSITORIES ........ 113
+CONTRIBUTIONS (YR) ...... 3101
+REPOSITORIES ............ 113
 LANGUAGES ............... 11
 TOTAL STARS ............. 63
 
 MOST ACTIVE (7 DAYS):
-  01 Nortaq-PlayNexus               0d ago
-  02 jhfjhgv                        3d ago
-  03 Epstein-Files-Investigation    3d ago
-  04 uap-ufo-archive                7d ago
+  01 BLACKHOLE-COSMOLOGY-LAB        0d ago
+  02 Epstein-Files-Investigation    0d ago
+  03 Nortaq-PlayNexus               0d ago
+  04 jhfjhgv                        4d ago
 
 SIGNAL WEATHER:
   ACTIVITY       ████████████  100%
   CHAOS INDEX    ████████████  100%
 
 ANOMALIES:
-  [!] threshold -- no activity for 31 days
-  [!] derceto-1992 -- no activity for 31 days
-  [!] ark-omnisuite -- no activity for 31 days
+  [!] threshold -- no activity for 32 days
+  [!] derceto-1992 -- no activity for 32 days
+  [!] ark-omnisuite -- no activity for 32 days
 
 FORECAST:
   HIGH development activity
-  8 repositories active in last 14 days
+  9 repositories active in last 14 days
 
 ```
 
@@ -715,7 +715,7 @@ FORECAST:
 ║ BUILD ...............● PASS    ║
 ║ DOCUMENTATION .......● PASS    ║
 ║                                ║
-║ LAST AUDIT          20261224  ║
+║ LAST AUDIT          20261225  ║
 ╚════════════════════════════════╝
 ```
 
@@ -724,6 +724,7 @@ FORECAST:
 ├────────────────────────────────┤
 │
 │  HTML                          │
+│  Python                        │
 │  TypeScript                    │
 │  CSS                           │
 │  #audio                        │
@@ -743,9 +744,9 @@ FORECAST:
 WHILE YOU WERE AWAY...
 
   +3 repositories modified
-  +3001 contributions (rolling year)
-  +112 new experiments this year
-  +112 total transmissions
+  +3101 contributions (rolling year)
+  +113 new experiments this year
+  +113 total transmissions
 
   The machine did not sleep.
 ```
@@ -761,13 +762,13 @@ PROJECT LIFECYCLE
     ├─ EPSTEIN-FILES-ARCHIVE
     └─ ... +45 more
 
-  ACTIVE (8)
+  ACTIVE (9)
+    ├─ BLACKHOLE-COSMOLOGY-LAB
+    ├─ Epstein-Files-Investigation
     ├─ Nortaq-PlayNexus
     ├─ jhfjhgv
-    ├─ Epstein-Files-Investigation
     ├─ uap-ufo-archive
-    ├─ roswell-incident-investigation
-    └─ ... +3 more
+    └─ ... +4 more
 
   MAINTENANCE (53)
     ├─ arena-workplace
