@@ -3,11 +3,12 @@
 ├────────────────────────────────┤
 │
 │  HTML                          │
-│  Python                        │
 │  TypeScript                    │
+│  Python                        │
 │  CSS                           │
 │  #audio                        │
 │  #typescript                   │
+│  #anomaly-detection            │
 │
 │ STATUS: OBSESSED               │
 ╰────────────────────────────────╯

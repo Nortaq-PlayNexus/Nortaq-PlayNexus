@@ -1,28 +1,28 @@
 ```text
 PROJECT LIFECYCLE
 
-  PROTOTYPE (50)
+  PROTOTYPE (49)
     ├─ ellen-file-source-index
     ├─ SecureVault
     ├─ nexus-agent-x
     ├─ PlayNexus-Foundry
     ├─ BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP
-    └─ ... +45 more
+    └─ ... +44 more
 
-  ACTIVE (8)
-    ├─ Epstein-Files-Investigation
-    ├─ BLACKHOLE-COSMOLOGY-LAB
+  ACTIVE (9)
     ├─ Nortaq-PlayNexus
+    ├─ BLACKHOLE-COSMOLOGY-LAB
+    ├─ nasa-investigation
+    ├─ Epstein-Files-Investigation
     ├─ jhfjhgv
-    ├─ uap-ufo-archive
-    └─ ... +3 more
+    └─ ... +4 more
 
   MAINTENANCE (54)
+    ├─ phantomtape-radio
     ├─ c4-advanced-file-checker
     ├─ arena-workplace
     ├─ playnexus-musicvidforge
     ├─ Personanal
-    ├─ opencode-on-render-mvaxb9pd
     └─ ... +49 more
 
   ARCHIVED (1)
