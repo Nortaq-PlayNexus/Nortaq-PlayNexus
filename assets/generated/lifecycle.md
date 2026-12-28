@@ -1,13 +1,13 @@
 ```text
 PROJECT LIFECYCLE
 
-  PROTOTYPE (49)
+  PROTOTYPE (46)
     ├─ ellen-file-source-index
     ├─ SecureVault
     ├─ nexus-agent-x
     ├─ PlayNexus-Foundry
     ├─ BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP
-    └─ ... +44 more
+    └─ ... +41 more
 
   ACTIVE (9)
     ├─ Nortaq-PlayNexus
@@ -17,13 +17,13 @@ PROJECT LIFECYCLE
     ├─ jhfjhgv
     └─ ... +4 more
 
-  MAINTENANCE (54)
+  MAINTENANCE (57)
+    ├─ pineal-godseye
+    ├─ sapphire-continuity-research
+    ├─ amis
     ├─ phantomtape-radio
     ├─ c4-advanced-file-checker
-    ├─ arena-workplace
-    ├─ playnexus-musicvidforge
-    ├─ Personanal
-    └─ ... +49 more
+    └─ ... +52 more
 
   ARCHIVED (1)
     ├─ ark-ini-manager
