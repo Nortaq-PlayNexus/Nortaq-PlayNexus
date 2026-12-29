@@ -4,11 +4,12 @@
 │
 │  HTML                          │
 │  TypeScript                    │
+│  JavaScript                    │
 │  Python                        │
 │  CSS                           │
 │  #audio                        │
 │  #typescript                   │
-│  #anomaly-detection            │
+│  #ambientcg                    │
 │
 │ STATUS: OBSESSED               │
 ╰────────────────────────────────╯

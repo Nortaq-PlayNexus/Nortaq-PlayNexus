@@ -1,29 +1,29 @@
 ```text
 PROJECT LIFECYCLE
 
-  PROTOTYPE (46)
+  PROTOTYPE (44)
     ├─ ellen-file-source-index
     ├─ SecureVault
     ├─ nexus-agent-x
     ├─ PlayNexus-Foundry
     ├─ BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP
-    └─ ... +41 more
+    └─ ... +39 more
 
-  ACTIVE (9)
+  ACTIVE (10)
     ├─ Nortaq-PlayNexus
+    ├─ threshold
     ├─ BLACKHOLE-COSMOLOGY-LAB
     ├─ nasa-investigation
     ├─ Epstein-Files-Investigation
-    ├─ jhfjhgv
-    └─ ... +4 more
+    └─ ... +5 more
 
-  MAINTENANCE (57)
+  MAINTENANCE (58)
+    ├─ cosmic-discovery-engine
     ├─ pineal-godseye
     ├─ sapphire-continuity-research
     ├─ amis
     ├─ phantomtape-radio
-    ├─ c4-advanced-file-checker
-    └─ ... +52 more
+    └─ ... +53 more
 
   ARCHIVED (1)
     ├─ ark-ini-manager
