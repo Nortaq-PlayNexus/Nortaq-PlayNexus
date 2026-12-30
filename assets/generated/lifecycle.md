@@ -1,21 +1,21 @@
 ```text
 PROJECT LIFECYCLE
 
-  PROTOTYPE (44)
+  PROTOTYPE (43)
     ├─ ellen-file-source-index
     ├─ SecureVault
     ├─ nexus-agent-x
     ├─ PlayNexus-Foundry
-    ├─ BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP
-    └─ ... +39 more
+    ├─ EPSTEIN-FILES-ARCHIVE
+    └─ ... +38 more
 
-  ACTIVE (10)
+  ACTIVE (12)
+    ├─ BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP
+    ├─ Manhattan-Project
     ├─ Nortaq-PlayNexus
     ├─ threshold
     ├─ BLACKHOLE-COSMOLOGY-LAB
-    ├─ nasa-investigation
-    ├─ Epstein-Files-Investigation
-    └─ ... +5 more
+    └─ ... +7 more
 
   MAINTENANCE (58)
     ├─ cosmic-discovery-engine

@@ -3,9 +3,9 @@
 ├────────────────────────────────┤
 │
 │  HTML                          │
+│  Python                        │
 │  TypeScript                    │
 │  JavaScript                    │
-│  Python                        │
 │  CSS                           │
 │  #audio                        │
 │  #typescript                   │
