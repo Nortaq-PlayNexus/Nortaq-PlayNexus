@@ -1,29 +1,29 @@
 ```text
 PROJECT LIFECYCLE
 
-  PROTOTYPE (43)
+  PROTOTYPE (42)
+    ├─ roswell-incident-investigation
+    ├─ tesla-fbi-foipa
+    ├─ Index-1-file-only
     ├─ ellen-file-source-index
     ├─ SecureVault
-    ├─ nexus-agent-x
-    ├─ PlayNexus-Foundry
-    ├─ EPSTEIN-FILES-ARCHIVE
-    └─ ... +38 more
+    └─ ... +37 more
 
-  ACTIVE (12)
+  ACTIVE (9)
+    ├─ Nortaq-PlayNexus
     ├─ BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP
     ├─ Manhattan-Project
-    ├─ Nortaq-PlayNexus
     ├─ threshold
     ├─ BLACKHOLE-COSMOLOGY-LAB
-    └─ ... +7 more
+    └─ ... +4 more
 
-  MAINTENANCE (58)
+  MAINTENANCE (62)
+    ├─ consciousness-indicator-battery
+    ├─ episodic-memory
+    ├─ ce-1-continuous-existence
+    ├─ phantom_vision_lab
     ├─ cosmic-discovery-engine
-    ├─ pineal-godseye
-    ├─ sapphire-continuity-research
-    ├─ amis
-    ├─ phantomtape-radio
-    └─ ... +53 more
+    └─ ... +57 more
 
   ARCHIVED (1)
     ├─ ark-ini-manager

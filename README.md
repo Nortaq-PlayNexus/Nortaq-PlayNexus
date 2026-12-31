@@ -243,7 +243,7 @@ Full list of published Zenodo records (auto-synced from my account):
 | 23132746 | ScientificDiscoveryLab investigation: Vortex density in random wave fields | [10.5281/zenodo.23132746](https://doi.org/10.5281/zenodo.23132746) |
 | 23132744 | ScientificDiscoveryLab investigation: Speckle contrast law | [10.5281/zenodo.23132744](https://doi.org/10.5281/zenodo.23132744) |
 
-<sup>ZENODO ARCHIVE · 30 RECORDS · SYNCED 2026-12-30 UTC · rebuilt by scripts/zenodo_sync.py · owner 1912072</sup>
+<sup>ZENODO ARCHIVE · 30 RECORDS · SYNCED 2026-12-31 UTC · rebuilt by scripts/zenodo_sync.py · owner 1912072</sup>
 
 Zenodo profile: https://zenodo.org/search?q=owners:1912072
 
@@ -377,8 +377,8 @@ The real-time 53-week signal strip, system metrics, the verifiable **SIGNAL HASH
 ┌─ TRANSMISSION STATUS ─────────────────────────────┐
 │ GITHUB ........... ONLINE      REPOS .............  114 │
 │ CONTRIBUTIONS ..... 3130    FOLLOWERS ..........    4 │
-│ UPLINK AGE ........  152 DAYS │
-│ SIGNAL HASH ....... A4C96B   SIGNAL ......... ########=.......  57%  PHASE 03 │
+│ UPLINK AGE ........  153 DAYS │
+│ SIGNAL HASH ....... 100C60   SIGNAL ......... ###########=....  84%  PHASE 00 │
 └──────────────────────────────────────────────────────┘
 
 // SIGNAL ACTIVITY -- REAL-TIME WEEK STRIP (LIVE DATA)
@@ -391,12 +391,12 @@ CONTRIBUTIONS ...... 3130
 REPOSITORIES ....... 114
 FOLLOWERS .......... 4
 COLLECTED STARS .... 60
-BROADCASTING FOR ... 152 DAYS (SINCE 2026-07-31 UTC)
+BROADCASTING FOR ... 153 DAYS (SINCE 2026-07-31 UTC)
 
 // RECENT CATCHES -- LAST 3 PUSHES
+  Nortaq-PlayNexus             PUSHED 2026-12-31
   BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP PUSHED 2026-12-30
   Manhattan-Project            PUSHED 2026-12-30
-  Nortaq-PlayNexus             PUSHED 2026-12-30
 
 // BROADCAST SCHEDULE -- REAL WORKFLOW CRONS
   SNAKE TRANSMITTER [daily] -> .github/workflows/snake.yml
@@ -417,9 +417,9 @@ COFFEE ........ REQUIRED
   <summary><code>CASES:// RAW ARCHIVE INDEX -- 114 FILES</code></summary>
 
 ```text
+  Nortaq-PlayNexus                 TypeScript   *1
   BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP Python       *1
   Manhattan-Project                -            *0
-  Nortaq-PlayNexus                 TypeScript   *1
   threshold                        JavaScript   *1
   BLACKHOLE-COSMOLOGY-LAB          Python       *0
   nasa-investigation               HTML         *2
@@ -520,7 +520,7 @@ COFFEE ........ REQUIRED
 ```
 </details>
 
-<sup>LAST REBROADCAST 20261230 UTC . data source: GRAPHQL . hash salt public in docs/how-to-verify.md</sup>
+<sup>LAST REBROADCAST 20261231 UTC . data source: GRAPHQL . hash salt public in docs/how-to-verify.md</sup>
 
 <!-- REBROADCAST:END -->
 
@@ -586,26 +586,10 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ ANOMALY-DETECTION · GITHUB-PAGES · HIROSE · HTML│
 │                                          │
 │ STARS  2     FORKS  0     ISSUES 0   │
-│ STATUS ████████░░  88%     │
+│ STATUS ████████░░  85%     │
 │ MATURITY █████░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/nasa-investigation]                        │
-╰──────────────────────────────────────────╯
-```
-
-```
-╭──────────────────────────────────────────╮
-│ ◉ BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-MIDNIGHT-CLIMAX-QKHILLTOP│
-│                                          │
-│ I've dedicated time to tracking down, gathering and │
-│                                          │
-│ AI                                      │
-│                                          │
-│ STARS  1     FORKS  0     ISSUES 0   │
-│ STATUS ██████████ 100%     │
-│ MATURITY ███░░░░░░░            │
-│                                          │
-│ [https://github.com/Nortaq-PlayNexus/BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP]                        │
 ╰──────────────────────────────────────────╯
 ```
 
@@ -627,6 +611,22 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 
 ```
 ╭──────────────────────────────────────────╮
+│ ◉ BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-MIDNIGHT-CLIMAX-QKHILLTOP│
+│                                          │
+│ I've dedicated time to tracking down, gathering and │
+│                                          │
+│ AI                                      │
+│                                          │
+│ STARS  1     FORKS  0     ISSUES 0   │
+│ STATUS █████████░  97%     │
+│ MATURITY ███░░░░░░░            │
+│                                          │
+│ [https://github.com/Nortaq-PlayNexus/BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP]                        │
+╰──────────────────────────────────────────╯
+```
+
+```
+╭──────────────────────────────────────────╮
 │ ◉ THRESHOLD                             │
 │                                          │
 │ THRESHOLD — browser first-person liminal-horror prot│
@@ -634,7 +634,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AMBIENTCG · BROWSER-GAME · FIRST-PERSON · GAME-PROTOTYPE│
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 7   │
-│ STATUS █████████░  94%     │
+│ STATUS █████████░  91%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/threshold]                        │
@@ -650,7 +650,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ OTHER                                   │
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 0   │
-│ STATUS ████████░░  88%     │
+│ STATUS ████████░░  85%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/Epstein-Files-Investigation]                        │
@@ -666,7 +666,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ DATA                                    │
 │                                          │
 │ STARS  2     FORKS  0     ISSUES 0   │
-│ STATUS █████░░░░░  58%     │
+│ STATUS █████░░░░░  55%     │
 │ MATURITY █████░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/uap-ufo-archive]                        │
@@ -675,7 +675,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 
 ```text
 PHANTOMTAPE // NIGHTLY INTELLIGENCE REPORT
-20261230
+20261231
 
 NEW REPOSITORIES ........ 114
 CONTRIBUTIONS (YR) ...... 3130
@@ -684,24 +684,24 @@ LANGUAGES ............... 11
 TOTAL STARS ............. 63
 
 MOST ACTIVE (7 DAYS):
-  01 BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP 0d ago
-  02 Manhattan-Project              0d ago
-  03 Nortaq-PlayNexus               0d ago
-  04 threshold                      1d ago
-  05 BLACKHOLE-COSMOLOGY-LAB        3d ago
+  01 Nortaq-PlayNexus               0d ago
+  02 BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP 1d ago
+  03 Manhattan-Project              1d ago
+  04 threshold                      2d ago
+  05 BLACKHOLE-COSMOLOGY-LAB        4d ago
 
 SIGNAL WEATHER:
   ACTIVITY       ████████████  100%
   CHAOS INDEX    ████████████  100%
 
 ANOMALIES:
-  [!] retro-source-vault -- no activity for 31 days
-  [!] derceto-1992 -- no activity for 37 days
-  [!] ark-omnisuite -- no activity for 37 days
+  [!] peffer-public-records -- no activity for 31 days
+  [!] retro-source-vault -- no activity for 32 days
+  [!] derceto-1992 -- no activity for 38 days
 
 FORECAST:
   HIGH development activity
-  12 repositories active in last 14 days
+  9 repositories active in last 14 days
 
 ```
 
@@ -717,7 +717,7 @@ FORECAST:
 ║ BUILD ...............● PASS    ║
 ║ DOCUMENTATION .......● PASS    ║
 ║                                ║
-║ LAST AUDIT          20261230  ║
+║ LAST AUDIT          20261231  ║
 ╚════════════════════════════════╝
 ```
 
@@ -725,10 +725,10 @@ FORECAST:
 │ CURRENT OBSESSION              │
 ├────────────────────────────────┤
 │
-│  HTML                          │
 │  Python                        │
 │  TypeScript                    │
 │  JavaScript                    │
+│  HTML                          │
 │  CSS                           │
 │  #audio                        │
 │  #typescript                   │
@@ -747,7 +747,7 @@ FORECAST:
 ```text
 WHILE YOU WERE AWAY...
 
-  +7 repositories modified
+  +4 repositories modified
   +3130 contributions (rolling year)
   +114 new experiments this year
   +114 total transmissions
@@ -758,29 +758,29 @@ WHILE YOU WERE AWAY...
 ```text
 PROJECT LIFECYCLE
 
-  PROTOTYPE (43)
+  PROTOTYPE (42)
+    ├─ roswell-incident-investigation
+    ├─ tesla-fbi-foipa
+    ├─ Index-1-file-only
     ├─ ellen-file-source-index
     ├─ SecureVault
-    ├─ nexus-agent-x
-    ├─ PlayNexus-Foundry
-    ├─ EPSTEIN-FILES-ARCHIVE
-    └─ ... +38 more
+    └─ ... +37 more
 
-  ACTIVE (12)
+  ACTIVE (9)
+    ├─ Nortaq-PlayNexus
     ├─ BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP
     ├─ Manhattan-Project
-    ├─ Nortaq-PlayNexus
     ├─ threshold
     ├─ BLACKHOLE-COSMOLOGY-LAB
-    └─ ... +7 more
+    └─ ... +4 more
 
-  MAINTENANCE (58)
+  MAINTENANCE (62)
+    ├─ consciousness-indicator-battery
+    ├─ episodic-memory
+    ├─ ce-1-continuous-existence
+    ├─ phantom_vision_lab
     ├─ cosmic-discovery-engine
-    ├─ pineal-godseye
-    ├─ sapphire-continuity-research
-    ├─ amis
-    ├─ phantomtape-radio
-    └─ ... +53 more
+    └─ ... +57 more
 
   ARCHIVED (1)
     ├─ ark-ini-manager

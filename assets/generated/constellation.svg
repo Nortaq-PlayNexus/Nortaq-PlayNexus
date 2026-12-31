@@ -342,7 +342,7 @@
 <text x="52" y="2457" fill="#E8E8E8" font-size="9">ellen-file-source-index</text>
 <text x="660" y="2457" fill="#8A8A8A" font-size="9">?</text>
 <line x1="40" y1="2460" x2="40" y2="2482" stroke="#9B59B6" stroke-width="1" opacity="0.4"/>
-<circle cx="40" cy="2482" r="3" fill="#FFC430"/>
+<circle cx="40" cy="2482" r="3" fill="#8A8A8A"/>
 <text x="52" y="2485" fill="#E8E8E8" font-size="9">peffer-public-records</text>
 <text x="660" y="2485" fill="#8A8A8A" font-size="9">HTML</text>
 <line x1="40" y1="2488" x2="40" y2="2510" stroke="#9B59B6" stroke-width="1" opacity="0.4"/>

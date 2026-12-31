@@ -2,10 +2,10 @@
 │ CURRENT OBSESSION              │
 ├────────────────────────────────┤
 │
-│  HTML                          │
 │  Python                        │
 │  TypeScript                    │
 │  JavaScript                    │
+│  HTML                          │
 │  CSS                           │
 │  #audio                        │
 │  #typescript                   │
