@@ -2,11 +2,10 @@
 │ CURRENT OBSESSION              │
 ├────────────────────────────────┤
 │
-│  Python                        │
 │  TypeScript                    │
+│  Python                        │
 │  JavaScript                    │
 │  HTML                          │
-│  CSS                           │
 │  #audio                        │
 │  #typescript                   │
 │  #ambientcg                    │

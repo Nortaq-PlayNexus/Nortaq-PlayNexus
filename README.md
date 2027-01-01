@@ -243,7 +243,7 @@ Full list of published Zenodo records (auto-synced from my account):
 | 23132746 | ScientificDiscoveryLab investigation: Vortex density in random wave fields | [10.5281/zenodo.23132746](https://doi.org/10.5281/zenodo.23132746) |
 | 23132744 | ScientificDiscoveryLab investigation: Speckle contrast law | [10.5281/zenodo.23132744](https://doi.org/10.5281/zenodo.23132744) |
 
-<sup>ZENODO ARCHIVE · 30 RECORDS · SYNCED 2026-12-31 UTC · rebuilt by scripts/zenodo_sync.py · owner 1912072</sup>
+<sup>ZENODO ARCHIVE · 30 RECORDS · SYNCED 2027-01-01 UTC · rebuilt by scripts/zenodo_sync.py · owner 1912072</sup>
 
 Zenodo profile: https://zenodo.org/search?q=owners:1912072
 
@@ -375,10 +375,10 @@ The real-time 53-week signal strip, system metrics, the verifiable **SIGNAL HASH
 
 ```text
 ┌─ TRANSMISSION STATUS ─────────────────────────────┐
-│ GITHUB ........... ONLINE      REPOS .............  114 │
+│ GITHUB ........... ONLINE      REPOS .............  115 │
 │ CONTRIBUTIONS ..... 3130    FOLLOWERS ..........    4 │
-│ UPLINK AGE ........  153 DAYS │
-│ SIGNAL HASH ....... 100C60   SIGNAL ......... ###########=....  84%  PHASE 00 │
+│ UPLINK AGE ........  154 DAYS │
+│ SIGNAL HASH ....... 378B70   SIGNAL ......... #########=......  66%  PHASE 00 │
 └──────────────────────────────────────────────────────┘
 
 // SIGNAL ACTIVITY -- REAL-TIME WEEK STRIP (LIVE DATA)
@@ -388,15 +388,15 @@ The real-time 53-week signal strip, system metrics, the verifiable **SIGNAL HASH
 
 // SYSTEM METRICS -- SNAPSHOT (AUDITABLE)
 CONTRIBUTIONS ...... 3130
-REPOSITORIES ....... 114
+REPOSITORIES ....... 115
 FOLLOWERS .......... 4
 COLLECTED STARS .... 60
-BROADCASTING FOR ... 153 DAYS (SINCE 2026-07-31 UTC)
+BROADCASTING FOR ... 154 DAYS (SINCE 2026-07-31 UTC)
 
 // RECENT CATCHES -- LAST 3 PUSHES
-  Nortaq-PlayNexus             PUSHED 2026-12-31
+  Nortaq-PlayNexus             PUSHED 2027-01-01
+  ark-ase-ini-configurator     PUSHED 2026-12-31
   BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP PUSHED 2026-12-30
-  Manhattan-Project            PUSHED 2026-12-30
 
 // BROADCAST SCHEDULE -- REAL WORKFLOW CRONS
   SNAKE TRANSMITTER [daily] -> .github/workflows/snake.yml
@@ -414,10 +414,11 @@ COFFEE ........ REQUIRED
 ```
 
 <details>
-  <summary><code>CASES:// RAW ARCHIVE INDEX -- 114 FILES</code></summary>
+  <summary><code>CASES:// RAW ARCHIVE INDEX -- 115 FILES</code></summary>
 
 ```text
   Nortaq-PlayNexus                 TypeScript   *1
+  ark-ase-ini-configurator         TypeScript   *0
   BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP Python       *1
   Manhattan-Project                -            *0
   threshold                        JavaScript   *1
@@ -516,11 +517,10 @@ COFFEE ........ REQUIRED
   envoy-proxy-crowdsec-bouncer     Go           *0
   agency-swarm                     Python       *0
   sqlalchemy-history               Python       *0
-  register                         JavaScript   *0
 ```
 </details>
 
-<sup>LAST REBROADCAST 20261231 UTC . data source: GRAPHQL . hash salt public in docs/how-to-verify.md</sup>
+<sup>LAST REBROADCAST 20270101 UTC . data source: GRAPHQL . hash salt public in docs/how-to-verify.md</sup>
 
 <!-- REBROADCAST:END -->
 
@@ -540,7 +540,7 @@ All generated nightly from real GitHub API data by `scripts/generate_assets.py`.
 ╠══════════════════════════════════════╣
 ║                                      ║
 ║  ACTIVITY       ████████████  100%    ║
-║  MOMENTUM       ██████████░░   84%    ║
+║  MOMENTUM       ███████████░   96%    ║
 ║  BUILD PRESSURE ████████████  100%    ║
 ║  CHAOS INDEX    ████████████  100%    ║
 ║                                      ║
@@ -556,7 +556,7 @@ All generated nightly from real GitHub API data by `scripts/generate_assets.py`.
 PHANTOMTAPE TECHNOLOGY GENOME
 
 Python         ████████████████████  52
-TypeScript     ████░░░░░░░░░░░░░░░░  11
+TypeScript     ████░░░░░░░░░░░░░░░░  12
 HTML           ███░░░░░░░░░░░░░░░░░  10
 JavaScript     ███░░░░░░░░░░░░░░░░░  8
 C#             █░░░░░░░░░░░░░░░░░░░  4
@@ -569,8 +569,8 @@ DOMAIN GENOME
 AI             ████████████████████  39
 DATA           ███████░░░░░░░░░░░░░  15
 AUDIO          ██████░░░░░░░░░░░░░░  12
+GAMING         ██████░░░░░░░░░░░░░░  12
 LANG           █████░░░░░░░░░░░░░░░  11
-GAMING         █████░░░░░░░░░░░░░░░  11
 OTHER          █████░░░░░░░░░░░░░░░  10
 SYSTEMS        ████░░░░░░░░░░░░░░░░  8
 EARTH          ███░░░░░░░░░░░░░░░░░  6
@@ -586,7 +586,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ ANOMALY-DETECTION · GITHUB-PAGES · HIROSE · HTML│
 │                                          │
 │ STARS  2     FORKS  0     ISSUES 0   │
-│ STATUS ████████░░  85%     │
+│ STATUS ████████░░  82%     │
 │ MATURITY █████░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/nasa-investigation]                        │
@@ -618,7 +618,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AI                                      │
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 0   │
-│ STATUS █████████░  97%     │
+│ STATUS █████████░  94%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP]                        │
@@ -634,7 +634,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AMBIENTCG · BROWSER-GAME · FIRST-PERSON · GAME-PROTOTYPE│
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 7   │
-│ STATUS █████████░  91%     │
+│ STATUS ████████░░  88%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/threshold]                        │
@@ -650,7 +650,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ OTHER                                   │
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 0   │
-│ STATUS ████████░░  85%     │
+│ STATUS ████████░░  82%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/Epstein-Files-Investigation]                        │
@@ -666,7 +666,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ DATA                                    │
 │                                          │
 │ STARS  2     FORKS  0     ISSUES 0   │
-│ STATUS █████░░░░░  55%     │
+│ STATUS █████░░░░░  52%     │
 │ MATURITY █████░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/uap-ufo-archive]                        │
@@ -675,29 +675,29 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 
 ```text
 PHANTOMTAPE // NIGHTLY INTELLIGENCE REPORT
-20261231
+20270101
 
-NEW REPOSITORIES ........ 114
+NEW REPOSITORIES ........ 0
 CONTRIBUTIONS (YR) ...... 3130
-REPOSITORIES ............ 114
+REPOSITORIES ............ 115
 LANGUAGES ............... 11
 TOTAL STARS ............. 63
 
 MOST ACTIVE (7 DAYS):
   01 Nortaq-PlayNexus               0d ago
-  02 BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP 1d ago
-  03 Manhattan-Project              1d ago
-  04 threshold                      2d ago
-  05 BLACKHOLE-COSMOLOGY-LAB        4d ago
+  02 ark-ase-ini-configurator       0d ago
+  03 BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP 2d ago
+  04 Manhattan-Project              2d ago
+  05 threshold                      3d ago
 
 SIGNAL WEATHER:
   ACTIVITY       ████████████  100%
   CHAOS INDEX    ████████████  100%
 
 ANOMALIES:
-  [!] peffer-public-records -- no activity for 31 days
-  [!] retro-source-vault -- no activity for 32 days
-  [!] derceto-1992 -- no activity for 38 days
+  [!] peffer-public-records -- no activity for 32 days
+  [!] retro-source-vault -- no activity for 33 days
+  [!] derceto-1992 -- no activity for 39 days
 
 FORECAST:
   HIGH development activity
@@ -717,7 +717,7 @@ FORECAST:
 ║ BUILD ...............● PASS    ║
 ║ DOCUMENTATION .......● PASS    ║
 ║                                ║
-║ LAST AUDIT          20261231  ║
+║ LAST AUDIT          20270101  ║
 ╚════════════════════════════════╝
 ```
 
@@ -725,11 +725,10 @@ FORECAST:
 │ CURRENT OBSESSION              │
 ├────────────────────────────────┤
 │
-│  Python                        │
 │  TypeScript                    │
+│  Python                        │
 │  JavaScript                    │
 │  HTML                          │
-│  CSS                           │
 │  #audio                        │
 │  #typescript                   │
 │  #ambientcg                    │
@@ -747,10 +746,10 @@ FORECAST:
 ```text
 WHILE YOU WERE AWAY...
 
-  +4 repositories modified
+  +5 repositories modified
   +3130 contributions (rolling year)
-  +114 new experiments this year
-  +114 total transmissions
+  +0 new experiments this year
+  +115 total transmissions
 
   The machine did not sleep.
 ```
@@ -759,28 +758,28 @@ WHILE YOU WERE AWAY...
 PROJECT LIFECYCLE
 
   PROTOTYPE (42)
+    ├─ uap-ufo-archive
     ├─ roswell-incident-investigation
     ├─ tesla-fbi-foipa
     ├─ Index-1-file-only
     ├─ ellen-file-source-index
-    ├─ SecureVault
     └─ ... +37 more
 
   ACTIVE (9)
     ├─ Nortaq-PlayNexus
+    ├─ ark-ase-ini-configurator
     ├─ BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP
     ├─ Manhattan-Project
     ├─ threshold
-    ├─ BLACKHOLE-COSMOLOGY-LAB
     └─ ... +4 more
 
-  MAINTENANCE (62)
+  MAINTENANCE (63)
+    ├─ aieval-lab
     ├─ consciousness-indicator-battery
     ├─ episodic-memory
     ├─ ce-1-continuous-existence
     ├─ phantom_vision_lab
-    ├─ cosmic-discovery-engine
-    └─ ... +57 more
+    └─ ... +58 more
 
   ARCHIVED (1)
     ├─ ark-ini-manager
