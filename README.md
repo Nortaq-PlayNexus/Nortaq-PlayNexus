@@ -243,7 +243,7 @@ Full list of published Zenodo records (auto-synced from my account):
 | 23132746 | ScientificDiscoveryLab investigation: Vortex density in random wave fields | [10.5281/zenodo.23132746](https://doi.org/10.5281/zenodo.23132746) |
 | 23132744 | ScientificDiscoveryLab investigation: Speckle contrast law | [10.5281/zenodo.23132744](https://doi.org/10.5281/zenodo.23132744) |
 
-<sup>ZENODO ARCHIVE · 30 RECORDS · SYNCED 2027-01-01 UTC · rebuilt by scripts/zenodo_sync.py · owner 1912072</sup>
+<sup>ZENODO ARCHIVE · 30 RECORDS · SYNCED 2027-01-02 UTC · rebuilt by scripts/zenodo_sync.py · owner 1912072</sup>
 
 Zenodo profile: https://zenodo.org/search?q=owners:1912072
 
@@ -377,8 +377,8 @@ The real-time 53-week signal strip, system metrics, the verifiable **SIGNAL HASH
 ┌─ TRANSMISSION STATUS ─────────────────────────────┐
 │ GITHUB ........... ONLINE      REPOS .............  115 │
 │ CONTRIBUTIONS ..... 3130    FOLLOWERS ..........    4 │
-│ UPLINK AGE ........  154 DAYS │
-│ SIGNAL HASH ....... 378B70   SIGNAL ......... #########=......  66%  PHASE 00 │
+│ UPLINK AGE ........  155 DAYS │
+│ SIGNAL HASH ....... 5E2F44   SIGNAL ......... ##########=.....  74%  PHASE 04 │
 └──────────────────────────────────────────────────────┘
 
 // SIGNAL ACTIVITY -- REAL-TIME WEEK STRIP (LIVE DATA)
@@ -391,10 +391,10 @@ CONTRIBUTIONS ...... 3130
 REPOSITORIES ....... 115
 FOLLOWERS .......... 4
 COLLECTED STARS .... 60
-BROADCASTING FOR ... 154 DAYS (SINCE 2026-07-31 UTC)
+BROADCASTING FOR ... 155 DAYS (SINCE 2026-07-31 UTC)
 
 // RECENT CATCHES -- LAST 3 PUSHES
-  Nortaq-PlayNexus             PUSHED 2027-01-01
+  Nortaq-PlayNexus             PUSHED 2027-01-02
   ark-ase-ini-configurator     PUSHED 2026-12-31
   BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP PUSHED 2026-12-30
 
@@ -520,7 +520,7 @@ COFFEE ........ REQUIRED
 ```
 </details>
 
-<sup>LAST REBROADCAST 20270101 UTC . data source: GRAPHQL . hash salt public in docs/how-to-verify.md</sup>
+<sup>LAST REBROADCAST 20270102 UTC . data source: GRAPHQL . hash salt public in docs/how-to-verify.md</sup>
 
 <!-- REBROADCAST:END -->
 
@@ -586,7 +586,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ ANOMALY-DETECTION · GITHUB-PAGES · HIROSE · HTML│
 │                                          │
 │ STARS  2     FORKS  0     ISSUES 0   │
-│ STATUS ████████░░  82%     │
+│ STATUS ███████░░░  79%     │
 │ MATURITY █████░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/nasa-investigation]                        │
@@ -618,7 +618,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AI                                      │
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 0   │
-│ STATUS █████████░  94%     │
+│ STATUS █████████░  91%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP]                        │
@@ -634,7 +634,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ AMBIENTCG · BROWSER-GAME · FIRST-PERSON · GAME-PROTOTYPE│
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 7   │
-│ STATUS ████████░░  88%     │
+│ STATUS ████████░░  85%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/threshold]                        │
@@ -650,7 +650,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ OTHER                                   │
 │                                          │
 │ STARS  1     FORKS  0     ISSUES 0   │
-│ STATUS ████████░░  82%     │
+│ STATUS ███████░░░  79%     │
 │ MATURITY ███░░░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/Epstein-Files-Investigation]                        │
@@ -666,7 +666,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 │ DATA                                    │
 │                                          │
 │ STARS  2     FORKS  0     ISSUES 0   │
-│ STATUS █████░░░░░  52%     │
+│ STATUS ████░░░░░░  49%     │
 │ MATURITY █████░░░░░            │
 │                                          │
 │ [https://github.com/Nortaq-PlayNexus/uap-ufo-archive]                        │
@@ -675,7 +675,7 @@ WEB            █░░░░░░░░░░░░░░░░░░░  2
 
 ```text
 PHANTOMTAPE // NIGHTLY INTELLIGENCE REPORT
-20270101
+20270102
 
 NEW REPOSITORIES ........ 0
 CONTRIBUTIONS (YR) ...... 3130
@@ -685,19 +685,19 @@ TOTAL STARS ............. 63
 
 MOST ACTIVE (7 DAYS):
   01 Nortaq-PlayNexus               0d ago
-  02 ark-ase-ini-configurator       0d ago
-  03 BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP 2d ago
-  04 Manhattan-Project              2d ago
-  05 threshold                      3d ago
+  02 ark-ase-ini-configurator       1d ago
+  03 BLUEBIRD-ARTICHOKE-MKULTRA-MKSEARCH-MKDELTA-MKNAOMI-MKOFTEN-MKCHICKWIT-Midnight-Climax-QKHILLTOP 3d ago
+  04 Manhattan-Project              3d ago
+  05 threshold                      4d ago
 
 SIGNAL WEATHER:
   ACTIVITY       ████████████  100%
   CHAOS INDEX    ████████████  100%
 
 ANOMALIES:
-  [!] peffer-public-records -- no activity for 32 days
-  [!] retro-source-vault -- no activity for 33 days
-  [!] derceto-1992 -- no activity for 39 days
+  [!] osmp -- no activity for 31 days
+  [!] peffer-public-records -- no activity for 33 days
+  [!] retro-source-vault -- no activity for 34 days
 
 FORECAST:
   HIGH development activity
@@ -717,7 +717,7 @@ FORECAST:
 ║ BUILD ...............● PASS    ║
 ║ DOCUMENTATION .......● PASS    ║
 ║                                ║
-║ LAST AUDIT          20270101  ║
+║ LAST AUDIT          20270102  ║
 ╚════════════════════════════════╝
 ```
 
@@ -746,7 +746,7 @@ FORECAST:
 ```text
 WHILE YOU WERE AWAY...
 
-  +5 repositories modified
+  +4 repositories modified
   +3130 contributions (rolling year)
   +0 new experiments this year
   +115 total transmissions
